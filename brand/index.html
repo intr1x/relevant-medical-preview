@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Команда развития медицинских digital-продуктов | Relevant</title>
+  <meta name="description" content="Развиваем сложные сайты, личные кабинеты, интеграции и сервисы клиник и медицинских организаций, когда продукт требует постоянных изменений в существующей инфраструктуре.">
+  <style>@font-face{font-family:Onest;src:url(media/5d27bd7fe4b79e94.ttf) format("truetype");font-weight:400;font-display:swap}@font-face{font-family:Onest;src:url(media/24744bba5ddd417b.ttf) format("truetype");font-weight:500;font-display:swap}:root{--wash: #e9efff;--inset: clamp(16px, 1.5vw, 24px);--overhang: clamp(10px, 1vw, 16px);--numeral: .07;--lit-numeral: .11;--type: Onest, sans-serif;--paper: #ffffff;--ink: #091735;--body: #354460;--green: #0245ee;--marker: #e31e24;--hover: #0034bb;--line: #c4d0ea;--link-line: #7487b0;--pad: clamp(20px, 5.55vw, 88px);--panel-gutter: clamp(8px, 1.4vw, 24px);--panel-radius: clamp(28px, 4.2vw, 64px);--space-1: 8px;--space-1-5: 12px;--space-2: 16px;--space-3: 24px;--space-4: 32px;--space-6: 48px;--space-section: 128px;--space-group: 80px;--space-lead: var(--space-4);--space-row: var(--space-3);--space-caption: var(--space-2);--space-detail: var(--space-1)}@media(max-width:1199px){:root{--space-section: 96px;--space-group: 64px;--space-lead: var(--space-3)}}@media(max-width:839px){:root{--space-section: 72px;--space-group: var(--space-6);--space-row: var(--space-2);--space-caption: var(--space-1-5)}}.section{display:grid;padding-block:var(--space-section);row-gap:var(--space-group)}.section--continuation{padding-block-start:0}.section--panel{margin-inline:calc(var(--panel-gutter) - var(--pad));padding-inline:calc(var(--pad) - var(--panel-gutter));border-radius:var(--panel-radius)}*{box-sizing:border-box}html,body{overflow-x:clip}body{margin:0 auto;max-width:1584px;padding-inline:var(--pad);background:var(--paper);color:var(--ink);font:400 1rem/1.4 var(--type);font-synthesis:none;letter-spacing:-.02em}a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:none}a:hover{color:var(--hover);text-decoration:underline;text-underline-offset:.26em}a:active{opacity:.76}a:focus-visible{outline:3px solid var(--hover);outline-offset:4px}header,address,.actions{display:flex;align-items:center}header{height:clamp(78px,7vw,104px);justify-content:space-between}.brand img{display:block;width:clamp(132px,11.6vw,178px);height:auto}address{gap:2.5rem;font-style:normal;font-weight:500}.first-screen{display:grid;margin-block-end:var(--space-group);min-height:min(calc(100svh - clamp(78px,7vw,104px)),920px);grid-template-rows:1fr auto}.intro{position:relative;display:grid;grid-template-columns:minmax(0,57fr) minmax(0,43fr);align-items:center;padding-block:clamp(var(--space-4),5vh,60px) clamp(var(--space-6),7vh,88px)}h1{min-width:0;margin:0 0 0 -.046em;font-size:clamp(3rem,5.88vw,5.8125rem);font-weight:500;line-height:1.01;letter-spacing:-.056em;overflow-wrap:break-word;text-wrap:balance}.mobile{display:none}p{margin:clamp(var(--space-3),2vw,var(--space-4)) 0 0;max-width:26.8em;font-size:clamp(1.0625rem,1.42vw,1.375rem);line-height:1.42;color:var(--body);text-wrap:pretty}.actions{flex-wrap:wrap;gap:var(--space-1) clamp(var(--space-3),2.2vw,var(--space-4));margin-top:clamp(28px,2.65vw,44px);font-size:clamp(.9375rem,1.16vw,1.125rem);font-weight:500}.primary{min-height:3.35em;padding:.8em 1.45em;justify-content:center;border-radius:7px;color:var(--paper);background:var(--green)}.primary:hover{color:var(--paper);background:var(--hover);text-decoration:none}.cases{text-decoration:underline;text-decoration-color:var(--link-line);text-underline-offset:.29em}.layers img{width:100%;height:auto;display:block}p,.actions,address{letter-spacing:-.02em}.layers{width:96%;height:auto;justify-self:end;pointer-events:none}@media(max-width:970px){.actions{align-items:flex-start;flex-direction:column;gap:4px}.layers{align-self:start;margin-top:2vw}}@media(max-width:839px){body{max-width:640px}header{height:68px}.brand img{width:124px}address{font-size:.9rem}.tel{display:none}.first-screen{min-height:0}.intro{display:block;padding-block:36px var(--space-3)}h1{font-size:min(10.95vw,4.1rem);line-height:1.02}.mobile{display:initial}.layers{position:absolute;top:var(--space-1);right:0;width:32%;margin:0}p{max-width:none;font-size:1rem;line-height:1.39;margin-top:20px}.actions{align-items:center;margin-top:var(--space-3);font-size:.96875rem}.primary{width:100%}}.expertise{display:grid;border-bottom:1px solid var(--line);grid-template-columns:repeat(4,minmax(0,1fr));margin-inline:calc(-1 * var(--inset))}.expertise h2{min-width:0;margin:0;font-weight:500;font-size:clamp(1rem,1.53vw,1.5rem);line-height:1.18;letter-spacing:-.035em;text-wrap:balance;overflow-wrap:break-word}.expertise p{margin:var(--space-1-5) 0 0;max-width:none;font-size:clamp(.9375rem,1.2vw,1.1875rem);line-height:1.36}.expertise article{isolation:isolate;position:relative;padding:clamp(28px,2.6vw,40px) var(--inset);min-height:184px;display:flex;flex-direction:column;align-items:flex-start;container-type:inline-size;box-shadow:inset 0 1px var(--line)}.expertise article+article{border-inline-start:1px solid var(--line)}.expertise article:before{content:"";position:absolute;inset:0;pointer-events:none;background:var(--wash);box-shadow:inset 0 3px var(--green);z-index:-2;opacity:var(--on, 0)}.number{position:absolute;inset:0 auto 0 calc(var(--inset) - var(--overhang) - .055em);display:flex;align-items:center;font-size:min(74cqi,218px);font-weight:400;font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.085em;color:var(--green);opacity:var(--opacity, var(--numeral));pointer-events:none;user-select:none;z-index:-1}@media(hover:hover)and (pointer:fine){.expertise article:hover{--on: 1;--opacity: var(--lit-numeral)}}@media(prefers-reduced-motion:no-preference){.expertise article:before,.number{transition:opacity .18s ease-out}}@media(min-width:971px){header{height:clamp(68px,9.5vh,104px)}.first-screen{min-height:min(calc(100svh - clamp(68px,9.5vh,104px)),960px)}.intro{padding-block:clamp(var(--space-2),2.5vh,36px) clamp(28px,4.8vh,56px)}.layers{max-width:max(332px,53vh)}h1{font-size:clamp(3.25rem,min(5.88vw,9vh),5.8125rem)}.intro p{font-size:clamp(1.0625rem,min(1.42vw,2.32vh),1.375rem)}}@media(min-width:971px)and (max-height:820px){.intro{padding-block:var(--space-1-5) 28px}.intro p{margin-top:20px}.actions{margin-top:var(--space-3)}.expertise p{font-size:clamp(.9375rem,1.2vw,1rem)}.expertise article{padding-block:var(--space-3)}}@media(max-width:990px){.expertise{grid-template-columns:repeat(2,minmax(0,1fr))}.expertise h2{font-size:1.125rem}.expertise article:nth-child(odd){border-inline-start:0}}@media(max-width:600px){.expertise{grid-template-columns:1fr;margin-inline:calc(-1 * var(--pad))}.expertise article{padding:var(--space-3) var(--pad);min-height:140px}.expertise article+article{border-inline-start:0}.expertise h2{font-size:1.25rem}.expertise p{margin-block:var(--space-detail) 0}.number{font-size:min(55cqi,160px);--inset: var(--pad);--overhang: 12px }}.site-footer{padding-block:var(--space-6) var(--space-3)}.footer-main,.footer-main nav,.footer-legal{display:flex;align-items:center;justify-content:space-between;gap:var(--space-row)}.footer-main{color:var(--green);font-weight:500}.footer-main nav{gap:clamp(16px,3vw,48px)}.footer-main .brand img{width:clamp(128px,11vw,168px)}.back-top{justify-content:center;width:48px;height:48px;background:var(--wash);border-radius:50%}.back-top svg{width:23px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.back-top:hover{background:var(--green);color:#fff}.footer-legal{margin-top:var(--space-4);padding-top:var(--space-2);border-top:1px solid var(--line);color:var(--inquiry-muted);font-size:clamp(.875rem,1.04vw,1rem);text-wrap:balance}.footer-legal span span{margin-left:.65em;white-space:nowrap}@media(max-width:1050px){.footer-legal{display:grid;grid-template-columns:repeat(2,1fr);row-gap:var(--space-1)}.footer-legal>span{grid-column:1 / -1}}@media(max-width:839px){.site-footer{padding-top:var(--space-4)}.footer-main{display:grid;grid-template-columns:1fr auto}.footer-main nav{grid-area:2 / 1 / 3 / 3;flex-wrap:wrap;gap:0 var(--space-3);justify-content:start}.footer-legal{margin-top:var(--space-2);grid-template-columns:1fr;row-gap:0}.footer-legal>span{margin-bottom:var(--space-1-5)}.footer-legal span span{display:block;margin:4px 0 0}}@media(prefers-reduced-motion:no-preference){.back-top,.contact .primary{transition:color .2s,background-color .2s}.back-top svg,.projects a svg,.contact .primary svg{transition:transform .22s ease-out}.back-top:hover svg{transform:translateY(-3px)}.projects a:hover svg,.contact .primary:hover svg{transform:translate(2px,-2px)}}
+</style>
+  <style>.clients{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(92px,8.6vw,136px);margin:0;padding:0;list-style:none}.clients li{position:relative;display:flex;align-items:center;justify-content:center;gap:var(--space-1);font-size:clamp(.875rem,1.12vw,1rem);font-weight:500;line-height:1.12;letter-spacing:-.035em}.clients li:before{content:"";position:absolute;inset:16% auto 16% 0;width:1px;background:#d9e2f6}#client-logos:not(.is-moving) li:nth-child(4n+1):before{content:none}.clients img{display:block;height:auto;flex:none}.logo-rnch{width:min(20%,45px)}.logo-labquest{width:min(68%,150px)}.logo-citilab{width:min(80%,188px);transform:translate(3%,-10%)}.logo-reaviz{width:min(37%,80px)}.logo-branchevsky{width:min(76%,170px)}.logo-gkb{width:min(18%,39px)}.logo-edental{width:min(78%,174px)}.logo-zub{width:min(32%,68px)}.logo-polis{width:min(71%,158px)}.logo-eml{width:min(70%,155px)}.logo-lor{width:min(21%,48px)}.logo-q-klinika{width:min(16%,34px)}.logo-q-klinika+span{font-size:1.125em}.logo-zabota{width:min(82%,188px)}.logo-vremya{width:min(31%,68px)}.logo-teplye{width:min(82%,186px)}.logo-icystit{width:min(46%,102px)}@media(max-width:839px){.clients{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(80px,20vw,118px)}.clients li{gap:6px;font-size:clamp(.625rem,3.1vw,1rem)}#client-logos:not(.is-moving) li:nth-child(odd):before{content:none}}.clients-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:var(--space-1)}.clients-heading button:not([hidden]){display:inline-flex;align-items:center;justify-content:center;min-height:44px;gap:var(--space-1);padding:0 var(--space-2);border-radius:24px;border:1px solid var(--line);background:#fff;font:500 clamp(.875rem,1.1vw,1rem)/1.2 var(--type);letter-spacing:-.02em;color:var(--green);cursor:pointer}.clients-heading button:focus-visible{outline:3px solid var(--hover);outline-offset:3px}.clients-heading button:not([hidden]):hover{background:var(--wash)}.clients-heading svg{width:16px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linejoin:round;stroke-linecap:round}.clients-heading [aria-expanded=false] path:last-child,.clients-heading [aria-expanded=true] path:first-child{display:none}@media(max-width:520px){.project-clients .clients-heading{font-size:clamp(1.375rem,6vw,1.875rem)}.clients-heading button:not([hidden]){padding-inline:10px;font-size:.8125rem;gap:6px}}#client-logos.is-moving{--cell: 21%;overflow:hidden;overflow:clip;margin-inline:calc(-1 * var(--case-inset));mask-image:linear-gradient(to right,transparent,black 7%,black 93%,transparent)}.is-moving .clients{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:var(--cell);will-change:transform}@media(max-width:1199px){#client-logos.is-moving{--cell: 26% }}@media(max-width:839px){#client-logos.is-moving{--cell: 46% }}
+</style>
+  <style>:root{--field: #061f64;--field-text: #d9e5ff;--field-line: #405b9e;--lit: #ffbfc1}.system{color:var(--paper);background:var(--field);grid-template-columns:minmax(0,42fr) minmax(0,52fr);grid-template-rows:max-content auto;column-gap:6%;align-content:center;align-items:center}.system-intro{grid-column:2;min-width:0}.system-intro p{color:var(--field-text);margin:var(--space-lead) 0 0;font-size:clamp(1rem,1.32vw,1.3125rem);max-width:32em}.system h2{min-width:0;margin:0 0 0 -.044em;font-size:clamp(2.25rem,3.98vw,3.9375rem);font-weight:500;letter-spacing:-.052em;line-height:1.04;text-wrap:balance;overflow-wrap:break-word}.situations{grid-column:2;align-self:start;border-bottom:1px solid var(--field-line)}.situations details{border-top:1px solid var(--field-line)}.situations summary{display:grid;grid-template-columns:1fr 1em;align-items:center;gap:20px;min-height:56px;padding-block:var(--space-row);font-size:clamp(1.125rem,1.67vw,1.625rem);letter-spacing:-.032em;line-height:1.28;font-weight:500;cursor:pointer;list-style:none;touch-action:manipulation}.situations summary::-webkit-details-marker{display:none}.situations summary:after{content:"";width:.84em;height:.84em;justify-self:center;background:linear-gradient(currentColor,currentColor) center / 100% 1.6px no-repeat,linear-gradient(currentColor,currentColor) center / 1.6px var(--vertical, 100%) no-repeat}.situations details[open] summary{--vertical: 0%;color:var(--lit)}.situations summary:focus-visible{outline:2px solid var(--lit);outline-offset:4px}.situations summary:active{opacity:.8}@media(hover:hover){.situations summary:hover{color:var(--lit)}}.situations p{margin:0;padding-bottom:var(--space-lead);font-size:clamp(1rem,1.32vw,1.3125rem);line-height:1.45;max-width:min(29em,94%);color:var(--field-text)}.stack{grid-column:1;grid-row:1 / span 2;position:relative;width:100%;aspect-ratio:560 / 712;align-self:center;pointer-events:none;--selected: 0;--gap: 80;--spread: 38}.plate{position:absolute;width:100%;aspect-ratio:560 / 308;top:50%;z-index:calc(5 - var(--i));--direction: clamp(-1, var(--i) - var(--selected), 1);--offset: calc((var(--i) - 2) * var(--gap) + var(--direction) * var(--spread));transform:translateY(calc(-50% + var(--offset) * 100% / 308));background:url(media/3aa00d4d9d432ad9.svg) center / contain no-repeat}.plate:nth-child(1){--i: 0 }.plate:nth-child(2){--i: 1 }.plate:nth-child(3){--i: 2 }.plate:nth-child(4){--i: 3 }.plate:nth-child(5){--i: 4 }.plate:after{content:"";position:absolute;inset:0;background:url(media/e1c1629c92c1cdae.svg) center / contain no-repeat;opacity:0}.plate[data-lit]:after{opacity:1}.stack[data-joined]{--gap: 24;--spread: 0 }@media(prefers-reduced-motion:no-preference){.stack:is([data-enter],[data-exit]){--gap: 24;--spread: 0 }.stack:is([data-enter],[data-exit]) .plate:after{opacity:0}.plate{transition:transform .48s cubic-bezier(.22,.7,.25,1)}.plate:after{transition:opacity .32s ease}.situations summary{transition:color .18s ease-out}}@media(max-width:839px){.system{grid-template-columns:minmax(0,1fr);grid-template-rows:auto}.system-intro,.situations,.stack{grid-column:1;grid-row:auto}.system h2{margin-top:0;font-size:clamp(1.625rem,7.72vw,2.75rem)}.stack{width:min(58vw,268px);justify-self:center}.situations summary{font-size:1.125rem;gap:var(--space-caption)}.situations p{font-size:1rem;max-width:100%}}
+</style>
+  <style>.team-stage{grid-template-columns:minmax(0,49fr) minmax(0,47fr);column-gap:4%;align-content:center;align-items:center}.team h2{width:max-content;max-width:100%;min-width:0;margin:0 0 0 -.044em;color:var(--green);font-size:min(5.85vw,5.8125rem);font-weight:500;letter-spacing:-.056em;line-height:1.02;overflow-wrap:break-word;text-wrap:balance;transform-origin:left top}.team h2>span{display:block;width:fit-content}.team-emphasis{margin-bottom:.2em;position:relative}.team-emphasis svg{position:absolute;width:101%;height:.2em;left:-.5%;top:102%;fill:none;stroke:var(--marker);stroke-width:5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:var(--unwritten, 0);pointer-events:none}.team-copy p{margin:0;max-width:none;font-size:clamp(1rem,1.32vw,1.3125rem);line-height:1.42}.team-copy p+p{margin-top:var(--space-row);font-weight:500;color:var(--ink)}.people{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,1.6fr) repeat(4,minmax(0,1fr));gap:var(--space-lead) var(--space-row);align-items:start;grid-template-rows:auto 1fr}.people figure:first-child{grid-row:1 / span 2;--person-size: clamp(1.25rem, 9.5cqi, 2.125rem)}.people figure,.contact-people figure{margin:0;min-width:0;position:relative;container-type:inline-size;--curve: .8em;--person-size: clamp(1rem, 10.5cqi, 1.6875rem)}.portrait,.person-name{font-size:var(--person-size)}.portrait{position:relative;overflow:clip;aspect-ratio:4 / 5;background:var(--wash);border-radius:var(--curve) var(--curve) var(--curve) 0}.portrait img{position:absolute;display:block;width:var(--zoom);height:auto;left:50%;top:38%;transform:translate(calc(-1 * var(--center)),calc(-1 * var(--eyes)))}.people figcaption,.contact-people figcaption{display:flow-root}.person-name{display:block;position:relative;width:min-content;margin-block-start:-2.64em;padding:.58em .76em 0 0;border-top-right-radius:var(--curve);background:var(--paper);color:var(--green);font-weight:500;line-height:1.03;letter-spacing:-.04em}.person-role{display:block;margin-top:var(--space-caption);font-size:clamp(.875rem,1.1vw,1.0625rem);line-height:1.34;color:var(--body);font-weight:400;letter-spacing:-.018em;text-wrap:pretty;overflow-wrap:break-word}.person-name:before,.person-name:after{content:"";position:absolute;width:var(--curve);height:var(--curve);background:radial-gradient(circle var(--curve) at 100% 0,transparent calc(100% - .7px),var(--paper) 100%)}.person-name:before{left:0;bottom:calc(100% - .5px)}.person-name:after{left:calc(100% - .5px);bottom:0}@container (width < 7.5rem){.person-name{width:auto;padding:0;margin-block-start:var(--space-caption);overflow-wrap:break-word}.person-name:before,.person-name:after{display:none}.portrait{border-radius:var(--curve)}}.team-count{display:flex;font-variant-numeric:tabular-nums;grid-column:2 / -1;align-self:end;align-items:center;gap:var(--space-row);color:var(--body);font-size:clamp(1.0625rem,1.5vw,1.5rem);line-height:1.18;letter-spacing:-.022em}.team-count:after{content:"";flex:1;height:1px;background:var(--line)}.team-number{font-size:clamp(3.25rem,5.9vw,5.75rem);font-weight:500;font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.062em;color:var(--green)}.show-team{position:absolute;top:calc(100svh - 96px);left:calc(50% - 28px);padding:var(--space-1-5);cursor:pointer;border:0;background:none;color:var(--green)}.show-team svg{display:block}.show-team:focus-visible,.people:focus-visible{outline:3px solid var(--hover);outline-offset:4px}.show-team:hover{color:var(--hover)}.show-team:active{opacity:.7}.show-team:disabled{opacity:.4;cursor:default}@media(min-width:991px)and (min-height:600px)and (prefers-reduced-motion:no-preference){.team[data-motion]:after{content:"";display:block;height:85svh}.team[data-motion] .team-stage{position:sticky;top:0;min-height:100svh}}@media(min-width:840px)and (max-width:990px){.people{column-gap:var(--space-1-5)}.people figure:not(:first-child){--person-size: .9375rem }}@media(max-width:839px){.team-stage{grid-template-columns:minmax(0,1fr);row-gap:var(--space-lead)}.team h2{font-size:min(11.9vw,4.625rem)}.team-copy{max-width:38rem;padding-top:var(--space-caption)}.people{margin-top:calc(var(--space-group) - var(--space-lead));grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;row-gap:calc(var(--space-row) * 2)}.people figure:first-child{grid-column:1 / -1;grid-row:auto;--person-size: clamp(1.25rem, 5.4vw, 1.5rem)}.people figure:first-child .portrait{aspect-ratio:3 / 2}.people figure:first-child img{width:124%}.person-role{font-size:clamp(.8125rem,3.4vw,1rem)}.team-count{grid-column:1 / -1;font-size:1rem;flex-wrap:wrap}.team-number{font-size:clamp(3.375rem,16vw,4.75rem)}}
+</style>
+  <style>:root{--inquiry-page: #eff4ff;--inquiry-rule: #b6c8ee;--inquiry-muted: #495e88;--inquiry-layer: #dce6ff;--inquiry-edge: #b1c7ff}.inquiry{background:var(--inquiry-page);grid-template-columns:minmax(0,44fr) minmax(0,48fr);column-gap:8%;align-items:center;row-gap:var(--space-6)}.inquiry :is(h2,h3,h4,p){min-width:0;margin:0;max-width:none;overflow-wrap:break-word}.inquiry :is(h2,h3,h4){text-wrap:balance;font-weight:500;color:var(--green)}.inquiry h2{margin-left:-.047em;font-size:min(4.42vw,4.375rem);line-height:1.03;letter-spacing:-.057em}.inquiry-brief>p{margin-top:var(--space-lead);font-size:clamp(1rem,1.35vw,1.3125rem);line-height:1.44;max-width:27em}.inquiry button{cursor:pointer;min-height:44px;background:transparent;font:inherit;color:inherit;border:none;padding:0;text-align:left;letter-spacing:inherit;touch-action:manipulation}.inquiry button:focus-visible{outline:3px solid var(--hover);outline-offset:3px}.inquiry button:active{opacity:.8}.inquiry-menu{--menu-inset: clamp(16px, 1.65vw, 26px);display:grid;margin-top:var(--space-group);margin-inline:calc(-1 * var(--menu-inset));font-size:clamp(1.25rem,2.26vw,2.25rem);line-height:1.25;font-weight:500;letter-spacing:-.035em;color:var(--green)}.inquiry-menu button{display:grid;width:100%;grid-template-columns:1.9em minmax(0,1fr) 1.25em;align-items:center;padding:.6em var(--menu-inset);border-radius:0;overflow-wrap:break-word}.inquiry-menu button+button{border-top:1px solid var(--inquiry-rule)}.inquiry-menu button[aria-pressed=true],.inquiry-menu button[aria-pressed=true]+button{border-top-color:transparent}.inquiry-menu span,.inquiry-nav span{font-size:.68em;color:var(--inquiry-muted);font-weight:400;font-variant-numeric:tabular-nums;letter-spacing:-.02em}.inquiry-menu button[aria-pressed=true]{background-color:var(--paper);border-radius:var(--space-1)}.inquiry-menu button[aria-pressed=true] span,.inquiry-menu button[aria-pressed=true]:after{color:var(--hover)}.inquiry-menu button:focus-visible{outline:2px solid transparent;outline-offset:-2px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.16em}.inquiry-menu button[aria-pressed=true]:after,.inquiry-nav button:after{content:"";display:block;width:1.25em;height:1.25em;background-color:currentColor;mask:url(media/fcc509d0c77d2289.svg) center / contain no-repeat}.inquiry-book{position:relative;isolation:isolate;--curve: clamp(14px,1.52vw,24px);--paper-inset: clamp(26px,3.35vw,52px);padding-top:var(--space-row)}.inquiry-book:before,.inquiry-book:after{position:absolute;content:"";height:25%;border-radius:var(--curve) var(--curve) 0 0}.inquiry-book:before{inset:0 8% auto;background-color:var(--inquiry-edge);z-index:-2}.inquiry-book:after{inset:calc(var(--space-row) / 2) 4% auto;background-color:var(--inquiry-layer);z-index:-1}.inquiry-pages{background:var(--paper);border-radius:var(--curve);padding:var(--paper-inset);padding-bottom:calc(var(--space-lead) + 60px);display:grid}.inquiry-pages article{grid-area:1 / 1}.inquiry-pages [hidden]{visibility:hidden;pointer-events:none;display:block}.inquiry h3{font-size:clamp(1.75rem,2.55vw,2.5rem);line-height:1.1;letter-spacing:-.045em;color:var(--ink);outline:none;scroll-margin-top:var(--space-lead)}.inquiry-note{margin-top:var(--space-lead)}.inquiry h4{font-size:clamp(1.0625rem,1.42vw,1.375rem);line-height:1.24;letter-spacing:-.03em}.inquiry-pages p{font-size:clamp(1rem,1.18vw,1.1875rem);line-height:1.43;letter-spacing:-.015em;text-wrap:pretty}.inquiry-note p{margin-top:var(--space-detail)}.inquiry-nav{position:absolute;bottom:0;right:0;display:flex;align-items:center;gap:var(--space-detail);padding:var(--space-1-5) 0 0 var(--space-row);border-radius:var(--curve) 0 0 0;background:var(--inquiry-page)}.inquiry-nav:before,.inquiry-nav:after{content:"";position:absolute;width:var(--curve);height:var(--curve);background:radial-gradient(circle var(--curve) at 0 0,transparent calc(100% - .7px),var(--inquiry-page) 100%)}.inquiry-nav:before{bottom:0;right:calc(100% - .5px)}.inquiry-nav:after{bottom:calc(100% - .5px);right:0}.inquiry-nav span{font-size:1rem;margin-right:var(--space-1)}.inquiry-nav button{display:grid;place-items:center;width:var(--space-6);height:var(--space-6);border-radius:50%;font-size:1.125rem;background:var(--green);color:var(--paper)}.inquiry-nav button:first-of-type:after{transform:rotate(180deg)}.inquiry-nav button:disabled{color:var(--inquiry-muted);background:var(--inquiry-page);border:1px solid var(--inquiry-rule);cursor:not-allowed}.inquiry .inquiry-care{grid-column:1 / -1;display:flex;align-items:center;gap:var(--space-caption);color:var(--inquiry-muted);font-size:clamp(.9375rem,1.15vw,1.125rem)}.inquiry-care:before{content:"";flex:0 0 1.6em;height:1.8em;background:url(media/f180098ea9aa6844.svg) center / contain no-repeat}@media(hover:hover){.inquiry-menu button[aria-pressed=false]:hover{color:var(--field);background-color:var(--inquiry-layer);border-radius:var(--space-1)}.inquiry-menu button:hover,.inquiry-menu button:hover+button{border-top-color:transparent}.inquiry-menu button[aria-pressed=false]:hover span{color:inherit}.inquiry-nav button:enabled:hover{background:var(--hover)}}@media(prefers-reduced-motion:no-preference){.inquiry-menu button{transition:background-color .16s ease-out,color .16s ease-out}.inquiry-menu span{transition:color .16s ease-out}.inquiry-pages article:not([hidden]){animation:turn-page .22s ease-out}@keyframes turn-page{0%{opacity:.22;transform:translateY(5px)}}}@media(max-width:1100px){.inquiry{grid-template-columns:minmax(0,44fr) minmax(0,51fr);column-gap:5%}}@media(max-width:839px){.inquiry{grid-template-columns:minmax(0,1fr);row-gap:var(--space-lead)}.inquiry h2{font-size:min(9.9vw,3.875rem)}.inquiry-menu{--menu-inset: var(--space-caption);margin-inline:0;margin-top:var(--space-lead);font-size:clamp(1rem,5.2vw,1.5rem)}.inquiry-menu button{grid-template-columns:1.65em minmax(0,1fr) 1.25em;padding-block:.78em}.inquiry-book{--paper-inset: clamp(18px,5.55vw,32px) }.inquiry-pages [hidden]{display:none}.inquiry h3{font-size:clamp(1.5rem,6.6vw,2rem)}.inquiry .inquiry-care{align-items:start;font-size:.875rem}}@media(max-width:380px){.inquiry-nav span{display:none}}
+</style>
+  <style>:root{--rn-overlay: rgba(3,16,55,.74);--rn-radius: clamp(10px,1vw,16px);--rn-before: #9ab6ff;--rn-after: #e31e24}.medical-cases{--case-inset: clamp(32px, 3.3vw, 56px);margin:var(--space-group) calc(var(--panel-gutter) - var(--pad)) 0;padding:var(--space-group) var(--panel-gutter) var(--panel-gutter);background:#edf2ff;border-radius:var(--panel-radius);gap:var(--space-4);grid-template-columns:minmax(0,1fr)}.medical-cases :where(h2,h3,.case-total,.rn-speaker h4){margin:0;min-width:0;font-weight:500;line-height:1.06;overflow-wrap:break-word;text-wrap:balance;letter-spacing:-.05em;color:var(--ink)}.cases-intro{margin:0 var(--case-inset) var(--space-2)}.cases-intro p{max-width:49em;margin-top:var(--space-row);text-wrap:pretty}#cases-title{font-size:min(5.1vw,5.05rem);letter-spacing:-.055em}.medical-case{display:grid;gap:var(--space-6);grid-template-columns:minmax(0,1fr);padding:var(--space-4) var(--case-inset) var(--case-inset);background:#fff;border-radius:calc(var(--panel-radius) - var(--panel-gutter));min-width:0}.case-main{display:grid;grid-template-columns:minmax(0,45fr) minmax(0,52fr);column-gap:3%;row-gap:var(--space-lead);align-items:center}.case-client{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:var(--space-row);padding-bottom:var(--space-4);border-bottom:1px solid var(--line)}.case-client img{width:clamp(72px,6vw,96px);height:auto}.case-client h3{font-size:clamp(1.5rem,2.2vw,2.25rem);letter-spacing:-.04em;line-height:1.15}.case-partnership{justify-self:end;padding:.65em 1.1em;border-radius:2em;background:var(--wash);color:var(--green);font-size:clamp(.875rem,1.1vw,1.0625rem);font-weight:500;line-height:1.25;text-align:center;text-wrap:balance}.case-story{align-self:start;min-width:0}.medical-case .case-total{display:flex;align-items:center;gap:.55em;font-size:min(2.55vw,2.52rem)}.case-result{flex:none;font-size:2.86em;font-weight:500;line-height:.96;letter-spacing:-.06em;word-spacing:.075em;margin-left:-.025em}.medical-case p{max-width:35em;font-size:clamp(1rem,1.3vw,1.3rem);margin:var(--space-2) 0 0}.rn-growth{margin:var(--space-lead) 0 var(--space-row);max-width:40rem}.rn-growth figcaption,.case-story h4:not(.case-total){margin:0;font-size:clamp(1.25rem,1.85vw,1.85rem);font-weight:500;letter-spacing:-.035em}.rn-comparison{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:var(--space-1-5) var(--space-3);margin-top:var(--space-2);font-size:clamp(.98rem,1.21vw,1.2rem);color:var(--body)}.rn-comparison i{height:1em;background:var(--rn-after);border-radius:0 4px 4px 0}.rn-comparison i:first-of-type{width:calc(100% * 380 / 1200);background:var(--rn-before)}.rn-comparison strong{color:var(--ink);text-align:right;font-size:1.31em;font-weight:500;line-height:1.1;letter-spacing:-.03em}.medical-case svg{fill:none;stroke:currentColor;stroke-width:1.65;stroke-linejoin:round;stroke-linecap:round;flex-shrink:0}.medical-case a,.medical-case button{touch-action:manipulation;cursor:pointer;color:var(--ink);font:inherit;letter-spacing:inherit}.rn a,.rn a:hover{text-decoration:none}.medical-case button{padding:0;background:var(--paper);border:1px solid var(--line);display:grid;place-items:center;border-radius:50%;width:46px;height:46px;flex:none}.medical-case :is(a,button):focus-visible{outline:3px solid var(--hover);outline-offset:4px}.rn button:active{opacity:.75}.rn [hidden]{display:none}.medical-case .case-link,.rn-talk .rn-read,.medical-case .review-link{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-1-5);font:500 clamp(1rem,1.22vw,1.18rem)/1.25 var(--type);letter-spacing:-.02em;text-decoration:none;padding:.8em 1.25em;border-radius:var(--space-1);min-height:48px;height:auto;width:auto}.case-story>.case-link{margin-top:var(--space-lead)}.medical-case .case-link{background:var(--green);color:var(--paper)}@media(min-width:840px){.rn .case-total{font-size:min(2.36vw,2.34rem)}}.rn .rn-campus{position:relative;width:100%;min-width:0;height:auto;border:0;border-radius:var(--rn-radius);background:#fff;cursor:zoom-in}.rn-campus img{display:block;width:100%;height:auto}.rn-campus svg{position:absolute;right:0;bottom:0;border:1px solid var(--line);border-radius:50%;background:#fff}.rn .rn-campus-view{width:min(96vw,1550px);padding:0;background:#fff}.rn-campus-view form{position:absolute;top:8px;right:8px;z-index:1}.rn-campus-view img{display:block;width:100%;height:auto;max-height:92dvh;object-fit:contain}.rn .rn-campus-view .rn-zoom{background:#fff;max-height:92dvh;border-radius:0}.rn .rn-campus-view .rn-zoom[data-zoom] img{width:clamp(980px,175%,2304px);max-height:none}.rn-talk{display:grid;grid-template-columns:minmax(11rem,19fr) minmax(0,59fr) auto;align-items:center;column-gap:clamp(24px,3.2vw,52px);border-top:1px solid var(--line);padding-top:var(--space-4)}.rn .rn-video{position:relative;display:block;border-radius:var(--rn-radius);overflow:hidden;color:#fff}.rn-video img{display:block;width:100%;height:auto;aspect-ratio:1.7;object-fit:cover}.rn-video span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:.45em;font-size:clamp(.875rem,1.12vw,1.125rem);font-weight:500;line-height:22px;background:#00104194}.rn-speaker h4{font-size:clamp(1.5rem,2.25vw,2.25rem);letter-spacing:-.038em}.rn-speaker p{max-width:39em;margin-top:var(--space-1-5);font-size:clamp(.98rem,1.18vw,1.18rem)}.rn-talk .rn-read{border:1px solid var(--line);background:transparent}.rn-gallery{color:var(--ink);background:var(--paper);padding:0 clamp(16px,2vw,32px);width:min(100% - 32px,1040px);max-width:none;max-height:94dvh;border:0;border-radius:var(--rn-radius);overscroll-behavior:contain}html{scrollbar-gutter:stable}html:has(.rn-gallery[open]){overflow-y:hidden}.rn-gallery::backdrop{background:var(--rn-overlay)}.rn-gallery h3{font-size:clamp(1.125rem,1.6vw,1.55rem);text-wrap:pretty;letter-spacing:-.035em}.rn-bar{display:flex;gap:var(--space-1);padding-block:var(--space-2);align-items:center;justify-content:space-between}.rn-bar form{margin:0}.rn .rn-zoom{display:block;width:100%;height:auto;min-height:0;border:0;padding:0;border-radius:var(--space-1);cursor:zoom-in}.rn .rn-zoom[data-zoom]{overflow:auto;max-height:62dvh;cursor:zoom-out;overscroll-behavior:contain}.rn .rn-zoom[data-zoom] img{width:auto;max-width:none;height:auto;min-width:100%}.rn-report{width:min(100% - 32px,900px)}.rn-report .rn-bar{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);z-index:1}.rn-review{width:min(100% - 32px,800px);padding:0;background:#fff}.rn-review form{position:sticky;top:6px;margin:0 6px 0 auto;width:fit-content;height:0}.rn-review img{display:block;width:100%;height:auto}.rn-reader{max-width:44rem;margin:var(--space-4) auto var(--space-6);overflow-wrap:anywhere}.rn-byline{display:flex;flex-wrap:wrap;gap:var(--space-1) var(--space-2);align-items:center;justify-content:space-between;font-size:1.1rem;font-weight:500;color:var(--green)}.rn-text :is(p,aside,li){max-width:none;font-size:clamp(1rem,1.25vw,1.16rem);color:var(--body);line-height:1.55}.rn-text aside{margin-top:var(--space-2);padding-left:var(--space-2);border-left:3px solid var(--marker)}.rn-text :is(h4,h5){line-height:1.17;font-weight:500;font-size:clamp(1.4rem,2.2vw,2rem);margin:var(--space-4) 0 0;letter-spacing:-.03em}.rn-text h5{font-size:1.3rem}.rn-text :is(ul,ol){padding-left:1.35em}.rn-text .rn-zoom{margin-top:var(--space-3);scroll-margin-top:8rem}.rn-text img{display:block;width:100%;height:auto;border-radius:var(--space-1)}.rn-text .rn-zoom+p{font-size:.925rem;margin-top:var(--space-1)}.labquest-cover{width:100%;height:auto;justify-self:center}#labquest .case-total{align-items:baseline}.labquest-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-row);max-width:40rem;padding:0;margin:var(--space-lead) 0;list-style:none;font-size:clamp(1rem,1.22vw,1.2rem);line-height:1.3;color:var(--body);text-wrap:balance}.labquest-stats li{border-top:1px solid var(--line);padding-top:var(--space-2)}.labquest-stats strong{display:block;margin-bottom:var(--space-1);font:500 clamp(2rem,3.45vw,3.4rem)/1 var(--type);color:var(--green);letter-spacing:-.05em}.case-review{display:grid;grid-template-columns:clamp(96px,10vw,160px) minmax(0,1fr) auto;align-items:center;gap:var(--space-2) var(--space-lead);margin:0;border-top:1px solid var(--line);padding-top:var(--space-4)}.case-review img{grid-row:1 / 3;width:100%;height:auto;border-radius:50%}.case-review blockquote{grid-area:1 / 2;margin:0;align-self:end;font-size:clamp(1.125rem,1.7vw,1.6875rem);line-height:1.26;letter-spacing:-.03em;text-wrap:pretty}.case-review figcaption{grid-area:2 / 2;align-self:start;color:var(--body)}.case-review strong{display:block;color:var(--green);font-weight:500}.medical-case .review-link{grid-area:1 / 3 / 3;border:0;background:var(--wash)}.rn-byline a{display:inline-flex;align-items:center;gap:var(--space-1);min-height:44px;padding:.6em 1em;border-radius:var(--space-1);background:var(--wash);color:var(--green);font-size:1rem;font-weight:500;cursor:pointer}@media(hover:hover){.rn-video:hover span{background:#001041b3}.rn-byline a:hover{background:var(--inquiry-layer)}.medical-case .case-link:hover{background:var(--hover)}.medical-case .review-link:hover,.rn .rn-read:hover,.rn button:not(.rn-zoom,.rn-campus):hover,.rn .rn-campus:hover svg{color:var(--ink);border-color:var(--hover);background:var(--inquiry-layer)}}@media(max-width:1050px){.rn-talk{grid-template-columns:minmax(10rem,22fr) minmax(0,60fr) auto}.rn-video span{font-size:.8125rem;gap:.3em}.rn-talk .rn-read{padding-inline:var(--space-2)}}@media(max-width:839px){.cases-intro{margin-bottom:var(--space-1)}#cases-title{font-size:min(10vw,3.8rem)}.medical-cases{--case-inset: clamp(16px, 4vw, 32px);gap:var(--space-3)}.medical-case{gap:var(--space-4);padding-block:var(--space-3)}.case-client{padding-bottom:var(--space-3);gap:var(--space-2)}.case-client img{width:64px}.case-client h3{font-size:clamp(1.375rem,3.5vw,1.625rem)}.case-partnership{font-size:.8125rem}.case-main{grid-template-columns:minmax(0,1fr);gap:var(--space-3)}.rn .rn-campus{grid-row:1}.labquest-cover{width:min(100%,440px);grid-row:1}.case-review{grid-template-columns:64px minmax(0,1fr);gap:var(--space-2);padding-top:var(--space-3)}.case-review img{grid-area:2 / 1}.case-review blockquote{grid-area:1 / 1 / 2 / -1}.case-review figcaption{align-self:center;font-size:.9rem}.medical-case .review-link{grid-area:3 / 1 / 4 / -1}.medical-case .case-total{font-size:min(5.15vw,1.9rem)}.case-result{font-size:3.1em}.rn-comparison{column-gap:var(--space-1-5);font-size:.94rem}.rn-comparison strong{font-size:1.16em}.rn-talk{grid-template-columns:minmax(0,1fr);padding-top:var(--space-3);gap:var(--space-2)}.rn-talk img{aspect-ratio:2;object-position:center 42%}.rn-video span{font-size:1rem;gap:.5em}.rn-speaker p{font-size:1rem}.rn-talk .rn-read{text-align:center;padding-inline:var(--space-1);gap:var(--space-1)}.rn-gallery{width:calc(100% - 16px)}}@media(max-width:660px){.case-client{grid-template-columns:auto minmax(0,1fr)}.case-client h3{grid-column:1 / -1;grid-row:2}.case-partnership{grid-column:2;grid-row:1;max-width:100%}}@media(max-width:480px){.case-story>.case-link{width:100%;padding-inline:var(--space-1);gap:var(--space-1);text-align:center}.rn-review form{height:44px}.rn-review button{width:38px;height:38px}}
+</style>
+  <style>.projects,.project-clients{min-width:0;padding:var(--case-inset);border-radius:calc(var(--panel-radius) - var(--panel-gutter));background:#fff}.projects>h3,.clients-heading{margin:0 0 var(--space-4);font-size:clamp(1.875rem,3.1vw,3.125rem);letter-spacing:-.05em}.clients-heading h3{font-size:inherit}.project-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-6) var(--space-row);margin:0;padding:0;list-style:none}.projects a{position:relative;display:block;border-radius:var(--space-2);text-decoration:none}.project-cards img{display:block;width:100%;height:auto;border-radius:var(--space-2);background:#edf2ff}.project-cards h4{display:flex;align-items:center;justify-content:space-between;gap:var(--space-1);margin:var(--space-caption) 0 0;font-weight:500;line-height:1.12;text-wrap:balance;font-size:clamp(1.25rem,1.75vw,1.75rem);letter-spacing:-.04em}.projects svg{flex:none;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65;color:var(--green)}.projects p{margin:var(--space-detail) 0 0;font-size:clamp(1rem,1.22vw,1.2rem);text-wrap:pretty}.project-destination{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}@media(hover:hover){.projects a:hover h4{text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}}@media(max-width:1039px){.project-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:659px){.projects>h3,.clients-heading{margin-bottom:var(--space-3)}.project-cards{grid-template-columns:1fr;row-gap:var(--space-4)}.project-cards h4{font-size:clamp(1.25rem,5.7vw,1.6rem)}}
+</style>
+  <style>.workflow{--rule: #c9d7f5;--card-pad: clamp(24px, 3.4vw, 56px);grid-template-columns:minmax(0,1fr);row-gap:var(--space-lead)}.workflow :is(h2,h3,p,ol,ul,figure,dl,dd){margin:0}.workflow :is(ol,ul){padding:0;list-style:none}.workflow :is(h2,h3){color:var(--green);font-weight:500;text-wrap:balance}.workflow h2{margin:0 0 var(--space-2) -.045em;font-size:min(5.1vw,5.05rem);line-height:1.02;letter-spacing:-.055em}.workflow p,.workflow dd{max-width:none;font-size:clamp(1rem,1.32vw,1.25rem);color:var(--body);line-height:1.44;text-wrap:pretty}.workflow svg{flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}.workflow button{display:flex;align-items:center;justify-content:center;gap:var(--space-1-5);border:0;padding:0;background:transparent;font:inherit;font-weight:500;letter-spacing:inherit;color:var(--green);cursor:pointer}.workflow button:focus-visible{outline:3px solid var(--hover);outline-offset:4px}.workflow-menu:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:var(--space-2);background:linear-gradient(var(--rule),var(--rule)) center / 100% 1px no-repeat}.workflow-menu button{background:var(--paper);box-shadow:0 0 0 12px var(--paper);min-height:44px;font-size:clamp(1rem,1.5vw,1.5rem);color:var(--inquiry-muted);border-radius:6px}.workflow-menu span{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--rule);border-radius:50%;font-size:1rem;font-variant-numeric:tabular-nums}.workflow-menu button[aria-pressed=true]{color:var(--green)}.workflow-menu [aria-pressed=true] span{background:var(--green);border-color:var(--green);color:#fff}.workflow-deck{position:relative}.workflow-steps{display:grid;gap:var(--space-3)}.workflow-steps>li{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--card-pad);align-items:center;padding:var(--card-pad);border-radius:var(--space-4);background:var(--inquiry-page)}.workflow.is-interactive .workflow-steps>li{grid-area:1 / 1}.workflow-steps>li[hidden]{visibility:hidden;pointer-events:none}.workflow-copy{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--space-2);align-items:center}.workflow.is-interactive .workflow-copy{padding-bottom:76px}.workflow-icon{width:clamp(44px,4.2vw,64px);background:#fff;padding:clamp(10px,1vw,16px);border-radius:50%;color:var(--green)}.workflow h3{font-size:clamp(1.5rem,2.35vw,2.375rem);line-height:1.12;letter-spacing:-.045em}.workflow-copy :is(p,.workflow-ai){grid-column:1 / -1}.workflow-example{width:100%;min-width:0;padding:var(--space-lead);border-radius:var(--space-3);background:#fff}.workflow-example figcaption{font-size:clamp(.9rem,1.1vw,1.0625rem);font-weight:500;color:var(--inquiry-muted)}.workflow-example p,.workflow-pricing dt{font-size:clamp(1.125rem,1.55vw,1.5rem);font-weight:500;line-height:1.27;color:var(--green);letter-spacing:-.03em}.workflow-example p{margin-top:var(--space-1)}.workflow-path{display:flex;align-items:center;justify-content:space-between;margin-top:var(--space-3);gap:var(--space-1)}.workflow-path span{padding:.56em 1em;border-radius:var(--space-1);background:var(--inquiry-page);color:var(--green);font-weight:500;font-size:clamp(.875rem,1.15vw,1.125rem);text-align:center;flex:1}.workflow-path span:last-child{background:var(--green);color:#fff}.workflow-path svg{width:7%;stroke:var(--hover)}.workflow-pricing>div+div{margin-top:var(--space-3);padding-top:var(--space-3);border-top:1px solid var(--rule)}.workflow-pricing dt{display:flex;align-items:center;gap:var(--space-1-5)}.workflow-pricing svg{width:24px}.workflow-pricing dd{margin:var(--space-1) 0 0 36px}.workflow-contract{background:transparent;padding:0;overflow:hidden}.workflow-contract img{display:block;width:100%;height:auto}.workflow-hours dl,.workflow-report dl{margin-top:var(--space-2)}.workflow-hours dl>div{display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-1);padding-block:var(--space-1-5);border-bottom:1px solid var(--rule)}.workflow-hours dl>div:last-child{padding-bottom:0;border:none;font-weight:500;color:var(--green)}.workflow-hours dd{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--green)}.workflow-hours dt,.workflow-report dt{font-size:clamp(.95rem,1.21vw,1.18rem)}.workflow-report dl>div{display:grid;grid-template-columns:8em minmax(0,1fr);align-items:center;gap:var(--space-2);margin-top:var(--space-2)}.workflow-report dd{display:flex;align-items:center;gap:var(--space-1-5);color:var(--green);font-weight:500}.workflow-report dd span{background:#90afff;height:1.25em;border-radius:4px}.workflow-report dl>div:last-child span{background:var(--green)}.workflow-ai ul,.workflow-ai li{display:flex;align-items:center;gap:var(--space-1);font-weight:500}.workflow-ai ul{margin-top:var(--space-2);gap:var(--space-row);flex-wrap:wrap}.workflow-ai img{width:24px;height:24px}.workflow-nav:not([hidden]){display:flex;align-items:center;gap:var(--space-1-5);position:absolute;left:var(--card-pad);bottom:var(--card-pad)}.workflow-nav button{min-width:48px;height:48px;border-radius:50%;border:1px solid var(--rule);background:#fff}.workflow-nav button[aria-disabled=true]{color:#7487b0;background:transparent;cursor:default}.workflow-nav button:last-of-type{min-width:9em;padding-inline:1em;background:var(--green);border:0;color:#fff;border-radius:24px}.workflow-nav svg{width:22px}.workflow-nav .restart .workflow-forward,.workflow-nav button:not(.restart) .workflow-restart{display:none}.workflow-status{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}@media(hover:hover){.workflow-menu [aria-pressed=false]:hover span{background:var(--wash);border-color:var(--hover)}.workflow-nav button:not([aria-disabled=true]):hover{color:#fff;background:var(--hover)}}@media(prefers-reduced-motion:no-preference){.workflow button,.workflow-menu span{transition:background-color .18s,color .18s}.workflow-steps>li:not([hidden]){animation:workflow-enter .24s ease-out}@keyframes workflow-enter{0%{opacity:.3;transform:translateY(8px)}}}@media(max-width:1199px){.workflow-path{gap:5px}.workflow-path span{padding-inline:.4em}.workflow-ai ul{gap:var(--space-1-5)}.workflow-ai li{font-size:.875rem}}@media(max-width:839px){.workflow{--card-pad: clamp(16px, 4vw, 24px);row-gap:var(--space-2)}.workflow h2{font-size:min(10vw,3.8rem);margin-bottom:var(--space-1)}.workflow-menu:not([hidden]){gap:0;background-position:center 19px}.workflow-menu button{box-shadow:none;flex-direction:column;gap:6px;font-size:clamp(.75rem,3.45vw,1rem)}.workflow-menu span{width:38px;height:38px;font-size:.875rem}.workflow-menu button{min-width:44px}.workflow-steps>li{grid-template-columns:minmax(0,1fr);align-content:center;gap:var(--space-2);border-radius:var(--space-3)}.workflow.is-interactive .workflow-copy{padding-bottom:0}.workflow.is-interactive .workflow-steps>li{padding-bottom:calc(var(--card-pad) + 68px)}.workflow-copy{gap:var(--space-1-5)}.workflow-nav:not([hidden]){right:var(--card-pad)}.workflow-nav button:last-of-type{flex:1}.workflow-contract img{max-height:208px;object-fit:contain}.workflow-example:not(.workflow-contract){padding:var(--space-2);border-radius:var(--space-2)}.workflow-pricing dd{margin-left:0}.workflow-pricing>div+div{margin-top:var(--space-2);padding-top:var(--space-2)}.workflow-hours dl{margin-top:var(--space-1)}.workflow-hours dl>div{padding-block:var(--space-1)}.workflow-ai ul{justify-content:space-between;gap:6px;margin-top:var(--space-1-5)}.workflow-ai li{gap:4px;font-size:.8125rem}.workflow-ai img{width:20px;height:20px}}@media(max-width:480px){.workflow-path span{font-size:.8125rem;padding-inline:.2em}.workflow-report dl>div{grid-template-columns:6.6em minmax(0,1fr);gap:6px}.workflow-report dd{gap:6px}}
+</style>
+  <style>.contact{margin-bottom:var(--panel-gutter);padding-block:var(--space-group);border-radius:clamp(24px,3vw,48px);box-shadow:inset 0 0 0 1px var(--line);grid-template-columns:minmax(0,42fr) minmax(0,52fr);grid-template-areas:"people title" "people quote" "people actions";gap:var(--space-lead) 6%;align-content:center}.contact h2{grid-area:title;margin:0 0 0 -.045em;color:var(--green);font-weight:500;font-size:min(4.15vw,4.125rem);line-height:1.04;letter-spacing:-.055em;text-wrap:balance}.contact-people{grid-area:people;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-row);align-self:center}.contact-people .person-role{max-width:15em;text-wrap:balance}.contact-quote{grid-area:quote;margin:0}.contact-quote blockquote,.contact-quote p{margin:0}.contact-quote p{max-width:none;font-size:clamp(1.0625rem,1.55vw,1.5rem);letter-spacing:-.025em;line-height:1.42}.contact-quote p+p{margin-top:var(--space-2)}.contact-quote figcaption{display:flex;align-items:center;gap:var(--space-1-5);margin-top:var(--space-2);color:var(--green);font-weight:500;font-size:clamp(1rem,1.25vw,1.25rem)}.contact-quote figcaption:before{content:"";width:var(--space-4);height:1px;background:currentColor}.contact-actions{grid-area:actions;display:flex;align-items:center;justify-content:space-between;gap:var(--space-2);padding-top:var(--space-row);border-top:1px solid var(--line);font-weight:500;font-size:clamp(1rem,1.27vw,1.25rem)}.contact .primary{gap:1em;flex:none;min-height:3em;padding:.7em 1.3em;border-radius:2em}.contact .primary svg{width:1.2em;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8}.contact address{gap:var(--space-row);color:var(--green);white-space:nowrap}@media(min-width:840px)and (max-width:1199px){.contact-people{gap:var(--space-1-5)}.contact address{flex-direction:column;align-items:start;gap:0}.contact address a{min-height:2.5em}}@media(max-width:839px){.contact{grid-template-columns:minmax(0,1fr);grid-template-areas:"title" "people" "quote" "actions";padding:var(--space-4) clamp(16px,4vw,24px);row-gap:var(--space-3)}.contact h2{font-size:min(9.6vw,3.5rem)}.contact-actions{flex-direction:column;gap:var(--space-1)}.contact address{justify-content:space-evenly;flex-wrap:wrap;gap:0 var(--space-1-5);width:100%}}
+</style>
+<style>:root{--brand-blue: #0245ee;--brand-red: #e31e24}::selection{background:#dce7ff;color:#001c63}.primary,.workflow-menu [aria-pressed=true] span{background:var(--brand-red);border-color:var(--brand-red)}.projects a svg{color:var(--brand-blue)}.primary:hover{background:#b7141a}.team-number,.project-cards a:hover h4,.case-result,.inquiry-menu button[aria-pressed=true] span,.inquiry-menu button[aria-pressed=true]:after{color:var(--brand-red)}.workflow-path svg{stroke:var(--brand-red)}.contact-quote figcaption:before{background:var(--brand-red)}.system .situations details[open] summary:after{color:#ff9296}.system .situations details[open] summary{color:#fff}.system .situations details:not([open]) summary{color:#cbdaff}.system .situations details:not([open]) summary:hover{color:#fff}.medical-case .case-link:hover,.workflow-report dl>div:last-child span,.workflow-path span:last-child{background:var(--brand-red)}.case-partnership,.medical-case .review-link,.rn .rn-read{color:#0039c8}.rn-gallery{color:var(--ink)}
+</style>
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta property="og:title" content="Relevant — команда развития медицинских digital-продуктов">
+  <meta property="og:description" content="Разработка и продвижение для клиник и лабораторий. Команда, проекты и подход к работе.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://intr1x.github.io/relevant-medical-preview/brand/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+</head>
+<body id="top">
+  <header>
+    <a class="brand" href="https://relevant.ru/">
+      <img src="media/25c64c7ce39d9730.svg" width="195" height="29" alt="Relevant">
+    </a>
+    <address>
+      <a href="mailto:info@relevant.ru">info@relevant.ru</a>
+      <a class="tel" href="tel:+78003330421">8 800 333-04-21</a>
+    </address>
+  </header>
+  <main>
+    <div class="first-screen">
+      <section class="intro" aria-labelledby="title">
+        <div>
+          <h1 id="title">Команда <br class="mobile">развития<br>
+            медицинских<br>
+            digital-продуктов</h1>
+          <p>Развиваем сложные сайты, личные кабинеты, интеграции и&nbsp;сервисы клиник и&nbsp;медицинских организаций, когда продукт требует постоянных изменений в&nbsp;существующей инфраструктуре.</p>
+          <div class="actions">
+            <a class="primary" href="#contact">Обсудить digital-продукт</a>
+            <a class="cases" href="#cases">Посмотреть медицинские кейсы</a>
+          </div>
+        </div>
+        <picture class="layers">
+          <source media="(max-width: 839px)" srcset="media/c4322697b917f44f.svg">
+          <img src="media/600733213a4ddf39.svg" width="561" height="556" alt="">
+        </picture>
+      </section>
+      <section class="expertise" aria-label="Опыт в медицине">
+        <article>
+          <span class="number" aria-hidden="true">01</span>
+          <h2>Разработка с&nbsp;нуля</h2>
+          <p>Создаём сайты клиник, личные кабинеты пациентов и&nbsp;сервисы для онлайн-записи и&nbsp;оплаты.</p>
+        </article>
+        <article>
+          <span class="number" aria-hidden="true">02</span>
+          <h2>Продвижение клиник</h2>
+          <p>Помогаем клиникам получать до&nbsp;1&nbsp;млн визитов из&nbsp;поиска в&nbsp;месяц.</p>
+        </article>
+        <article>
+          <span class="number" aria-hidden="true">03</span>
+          <h2>Техподдержка</h2>
+          <p>Обеспечиваем стабильную и&nbsp;безопасную работу сайтов с&nbsp;большими объёмами данных.</p>
+        </article>
+        <article>
+          <span class="number" aria-hidden="true">04</span>
+          <h2>Интеграции и&nbsp;доработки</h2>
+          <p>Подключаем сайт к&nbsp;МИС и&nbsp;1С, чтобы расписание врачей и&nbsp;цены обновлялись автоматически.</p>
+        </article>
+      </section>
+    </div>
+
+    <section class="system section section--panel" id="system" aria-labelledby="system-title">
+      <div class="system-intro">
+        <h2 id="system-title">Когда digital становится<br> сложной системой</h2>
+        <p>Чем крупнее медицинская организация, тем больше времени уходит на&nbsp;координацию подрядчиков, управление сервисами и&nbsp;решение операционных задач.</p>
+      </div>
+
+      <div class="stack" aria-hidden="true">
+        <div class="plate" data-lit></div>
+        <div class="plate"></div>
+        <div class="plate"></div>
+        <div class="plate"></div>
+        <div class="plate"></div>
+      </div>
+
+      <div class="situations">
+        <details name="situation" open>
+          <summary>Много подрядчиков и&nbsp;зон ответственности</summary>
+          <p>У&nbsp;каждого исполнителя свои задачи, сроки, приоритеты и&nbsp;показатели эффективности. Координация их&nbsp;работы ложится на&nbsp;отдел маркетинга.</p>
+        </details>
+        <details name="situation">
+          <summary>Десятки взаимосвязанных систем</summary>
+          <p>Сайт, МИС, CRM, телефония, аналитика, рекламные кабинеты и&nbsp;внешние сервисы. Изменения в&nbsp;одной системе требуют согласованных действий в&nbsp;других.</p>
+        </details>
+        <details name="situation">
+          <summary>Огромный объём ежедневных задач</summary>
+          <p>Обновление информации о&nbsp;врачах и&nbsp;услугах, публикация контента, доработки сайта, запуск рекламы, работа с&nbsp;отзывами и&nbsp;медицинскими агрегаторами.</p>
+        </details>
+        <details name="situation">
+          <summary>Сложно быстро реализовать новую инициативу</summary>
+          <p>Даже запуск одной услуги требует участия нескольких специалистов, постановки десятка задач и&nbsp;постоянного контроля их&nbsp;исполнения.</p>
+        </details>
+        <details name="situation">
+          <summary>На&nbsp;развитие не&nbsp;остаётся времени</summary>
+          <p>Операционная нагрузка растёт вместе с&nbsp;бизнесом. Стратегические инициативы, новые продукты и&nbsp;поиск точек роста постоянно откладываются.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="team" id="team" aria-labelledby="team-title">
+      <div class="team-stage section">
+        <h2 id="team-title">
+          <span class="team-emphasis">Одна команда<svg aria-hidden="true" viewBox="0 0 540 22" preserveAspectRatio="none">
+            <path d="M4 17C137 7 367 2 508 6Q555 8 521 11Q460 12 406 17" pathLength="1"/>
+          </svg></span>
+          <span>для всего digital</span>
+        </h2>
+        <div class="team-copy">
+          <p>Берём на&nbsp;себя управление и&nbsp;реализацию digital-задач медицинской организации. Объединяем разработку, техническую поддержку, интеграции, продвижение, контент и&nbsp;репутацию в&nbsp;одной команде.</p>
+          <p>Вы определяете бизнес-приоритеты. Мы&nbsp;организуем работу и&nbsp;отвечаем за&nbsp;результат.</p>
+        </div>
+        <div class="people" id="people" role="group" aria-label="Команда медицинского направления, всего 40 человек" tabindex="-1">
+          <figure>
+            <div class="portrait" style="--zoom: 206%; --center: 52%; --eyes: 24.8%">
+              <img src="media/dec3af008b0230b9.webp" width="1230" height="1845" alt="" loading="lazy" decoding="async">
+            </div>
+            <figcaption><span class="person-name">Ирина Цибер</span><span class="person-role">Руководитель медицинского направления</span></figcaption>
+          </figure>
+          <figure>
+            <div class="portrait" style="--zoom: 216%; --center: 55%; --eyes: 24.2%">
+              <img src="media/39e0f609de6ce4d1.webp" width="1230" height="1845" alt="" loading="lazy" decoding="async">
+            </div>
+            <figcaption><span class="person-name">Никита Кожин</span><span class="person-role">Руководитель проектов</span></figcaption>
+          </figure>
+          <figure>
+            <div class="portrait" style="--zoom: 100%; --center: 50%; --eyes: 35%">
+              <img src="media/8d7956bfa74c6d58.webp" width="1230" height="1845" alt="" loading="lazy" decoding="async">
+            </div>
+            <figcaption><span class="person-name">Андрей Чекотило</span><span class="person-role">Технический директор</span></figcaption>
+          </figure>
+          <figure>
+            <div class="portrait" style="--zoom: 211%; --center: 49%; --eyes: 23.9%">
+              <img src="media/21303c15762cb5ee.webp" width="1230" height="1845" alt="" loading="lazy" decoding="async">
+            </div>
+            <figcaption><span class="person-name">Илья Сидорин</span><span class="person-role">Руководитель отдела поискового маркетинга</span></figcaption>
+          </figure>
+          <figure>
+            <div class="portrait" style="--zoom: 211%; --center: 53.8%; --eyes: 22.3%">
+              <img src="media/e31386bb426c78ad.webp" width="1230" height="1845" alt="" loading="lazy" decoding="async">
+            </div>
+            <figcaption><span class="person-name">Людмила Семёнова</span><span class="person-role">Руководитель SERM-направления</span></figcaption>
+          </figure>
+          <div class="team-count">
+            <span class="team-number">+35</span>
+            <span>специалистов<br>за кадром</span>
+          </div>
+        </div>
+        <button class="show-team" type="button" aria-label="Показать команду" aria-controls="people" hidden>
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M16 3v25M5 17l11 11 11-11"/></svg>
+        </button>
+      </div>
+    </section>
+    <section class="inquiry section section--panel" id="inquiry" aria-labelledby="inquiry-title">
+      <div class="inquiry-brief">
+        <h2 id="inquiry-title">Как мы привлекаем<br> пациентов?</h2>
+        <p>Разберём на&nbsp;примере одной из&nbsp;самых частых задач директора по&nbsp;маркетингу — увеличения количества обращений в&nbsp;клинику.</p>
+        <div class="inquiry-menu" aria-label="Этапы работы" role="group">
+          <button type="button" aria-controls="research" aria-pressed="true"><span>01</span>Исследование и&nbsp;аналитика</button>
+          <button type="button" aria-controls="strategy" aria-pressed="false"><span>02</span>Стратегия</button>
+          <button type="button" aria-controls="implementation" aria-pressed="false"><span>03</span>Внедрение решений</button>
+          <button type="button" aria-controls="development" aria-pressed="false"><span>04</span>Развитие и&nbsp;автоматизация</button>
+        </div>
+      </div>
+      <div class="inquiry-book">
+        <div class="inquiry-pages" aria-live="polite">
+          <article id="research">
+            <h3>Где клиника теряет пациентов?</h3>
+            <div class="inquiry-note">
+              <h4>Сайт и репутация клиники</h4>
+              <p>Проверяем, как представлены филиалы в&nbsp;поиске и&nbsp;на&nbsp;картах, читаем отзывы. Изучаем CMS, замеряем скорость загрузки страниц и&nbsp;проверяем форму записи.</p>
+            </div>
+            <div class="inquiry-note">
+              <h4>От первого перехода до приёма</h4>
+              <p>Сопоставляем данные сайта, телефонии, CRM и&nbsp;МИС. Сравниваем по&nbsp;филиалам, сколько обращений, записей и&nbsp;визитов дают реклама и&nbsp;поиск.</p>
+            </div>
+            <div class="inquiry-note">
+              <h4>Интервью с пациентами и администраторами</h4>
+              <p>Просим пациентов найти врача и&nbsp;записаться на&nbsp;сайте. Смотрим, где возникают трудности. Уточняем у&nbsp;администраторов, с&nbsp;какими вопросами чаще всего звонят.</p>
+            </div>
+          </article>
+          <article id="strategy" hidden>
+            <h3>Что меняем в&nbsp;первую очередь?</h3>
+            <div class="inquiry-note">
+              <h4>Выводы исследования</h4>
+              <p>В&nbsp;нашем примере реклама ведёт на&nbsp;общую страницу услуги. Цену и&nbsp;свободное время в&nbsp;нужном филиале можно узнать только по&nbsp;телефону. В&nbsp;часы пик часть звонков пропускают.</p>
+            </div>
+            <div class="inquiry-note">
+              <h4>Порядок работ</h4>
+              <p>Сначала даём пациентам возможность записаться онлайн и&nbsp;налаживаем обратные звонки. Затем усиливаем продвижение филиалов, где у&nbsp;врачей есть свободные часы.</p>
+            </div>
+            <div class="inquiry-note">
+              <h4>Цели и бюджет</h4>
+              <p>Согласуем с&nbsp;клиникой план по&nbsp;обращениям и&nbsp;записям для каждого филиала, допустимую стоимость обращения и&nbsp;бюджет.</p>
+            </div>
+          </article>
+          <article id="implementation" hidden>
+            <h3>Как реализуем план?</h3>
+            <div class="inquiry-note">
+              <h4>Сайт и онлайн-запись</h4>
+              <p>Подключаем сайт к&nbsp;МИС. На&nbsp;странице услуги пациент видит цены и&nbsp;расписание по&nbsp;филиалам, выбирает врача и&nbsp;записывается на&nbsp;приём.</p>
+            </div>
+            <div class="inquiry-note">
+              <h4>Телефония и CRM</h4>
+              <p>Связываем телефонию с&nbsp;CRM. По&nbsp;каждому пропущенному звонку администратор получает задачу перезвонить. Руководитель видит, кто ещё ждёт ответа.</p>
+            </div>
+            <div class="inquiry-note">
+              <h4>Поиск, реклама и контент</h4>
+              <p>Готовим с&nbsp;врачами статьи, дорабатываем страницы услуг под запросы пациентов. Настраиваем рекламу с&nbsp;учётом загрузки врачей. По&nbsp;объявлению пациент сразу попадает на&nbsp;страницу услуги в&nbsp;своём филиале.</p>
+            </div>
+          </article>
+          <article id="development" hidden>
+            <h3>Как развиваем систему после запуска?</h3>
+            <div class="inquiry-note">
+              <h4>Оцениваем результат по филиалам</h4>
+              <p>Сравниваем число и&nbsp;стоимость обращений до&nbsp;и&nbsp;после запуска. Проверяем, сколько пациентов записались и&nbsp;сколько дошли до&nbsp;приёма.</p>
+            </div>
+            <div class="inquiry-note">
+              <h4>Снижаем нагрузку на администраторов</h4>
+              <p>Если пациенты часто звонят, чтобы перенести приём, подключаем чат-бота к&nbsp;МИС. Пациент выбирает новое время в&nbsp;чате, расписание обновляется автоматически.</p>
+            </div>
+            <div class="inquiry-note">
+              <h4>Улучшаем работу всей сети</h4>
+              <p>Смотрим, сколько времени уходит на&nbsp;перенос записей и&nbsp;реже ли пациенты пропускают приём. Внедряем удачные решения в&nbsp;других филиалах, корректируем рекламу и&nbsp;план доработок.</p>
+            </div>
+          </article>
+        </div>
+        <div class="inquiry-nav">
+          <span aria-live="polite" aria-atomic="true">1 из 4</span>
+          <button type="button" aria-label="Предыдущий этап" disabled></button>
+          <button type="button" aria-label="Следующий этап"></button>
+        </div>
+      </div>
+      <p class="inquiry-care">Следим за стабильностью сервисов. На всех этапах учитываем требования российского законодательства к&nbsp;хранению и&nbsp;защите персональных данных.</p>
+    </section>
+
+    <section class="medical-cases section" id="cases" aria-labelledby="cases-title">
+      <div class="cases-intro">
+        <h2 id="cases-title">Медицинские проекты</h2>
+        <p>В&nbsp;РНЦХ мы помогли пациентам находить врачей через Яндекс. В&nbsp;«ЛабКвест» объединили данные с&nbsp;сайта, из&nbsp;приложения и&nbsp;отделений, чтобы пациенты вовремя узнавали о&nbsp;готовности анализов.</p>
+      </div>
+      <article class="medical-case rn" id="rnch" aria-labelledby="rn-name">
+        <div class="case-client">
+          <img src="media/7368d2ea0a1dbe47.svg" width="62" height="67" alt="" loading="lazy">
+          <h3 id="rn-name">РНЦХ им. академика Б.&nbsp;В.&nbsp;Петровского</h3>
+          <span class="case-partnership">Работаем вместе больше 5&nbsp;лет</span>
+        </div>
+        <div class="case-main">
+          <div class="case-story">
+            <h4 class="case-total"><span class="case-result">16&nbsp;711</span> обращений за&nbsp;месяц</h4>
+            <p>В&nbsp;августе 2024 года на&nbsp;сайте ckbran.ru зафиксировали 14&nbsp;145 звонков и&nbsp;2&nbsp;566 заявок.</p>
+            <figure class="rn-growth">
+              <figcaption>Визиты из&nbsp;поиска за&nbsp;месяц</figcaption>
+              <div class="rn-comparison">
+                <span>На старте</span><i aria-hidden="true"></i><strong>380&nbsp;тыс.</strong>
+                <span>Результат</span><i aria-hidden="true"></i><strong>1,2&nbsp;млн</strong>
+              </div>
+            </figure>
+            <p>Мы адаптировали страницы услуг для смартфонов, добавили карточки врачей в&nbsp;поиск Яндекса и&nbsp;настроили аналитику звонков и&nbsp;заявок.</p>
+            <a class="case-link" href="https://relevant.ru/cases/rncx-complex/" target="_blank" rel="noopener" aria-label="Читать кейс РНЦХ на relevant.ru в новой вкладке">
+              Читать кейс РНЦХ
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5M14 3h7v7M21 3 10 14"/></svg>
+            </a>
+          </div>
+          <button type="button" class="rn-campus" aria-haspopup="dialog" aria-controls="rn-campus-view" aria-label="Рассмотреть корпуса РНЦХ">
+            <img src="media/fe8be363aa51d825.webp" width="2304" height="1548" loading="lazy" decoding="async" alt="Архитектурная иллюстрация РНЦХ. Клинические центры, научные корпуса и филиалы показаны в условном расположении.">
+            <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M13 20v-7h7m4 0h7v7m0 4v7h-7m-4 0h-7v-7"/></svg>
+          </button>
+        </div>
+        <figure class="case-review">
+          <img src="media/9871fd4da88b4108.webp" width="512" height="512" alt="" loading="lazy">
+          <blockquote>«Правильная комплексная стратегия продвижения дала результат не только по трафику и позициям, но оказала эффект на количество заявок и рост числа пациентов»</blockquote>
+          <button class="review-link" type="button" aria-haspopup="dialog" aria-controls="rn-review">
+            <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+            Прочитать отзыв
+          </button>
+          <figcaption><strong>Ольга Знаменская</strong>Руководитель отдела маркетинга и&nbsp;продаж РНЦХ им.&nbsp;академика Б.&nbsp;В.&nbsp;Петровского</figcaption>
+        </figure>
+        <div class="rn-talk" id="rn-talk">
+          <a class="rn-video" href="https://www.youtube.com/watch?v=hNfGjSwmHJI" target="_blank" rel="noopener" aria-label="Смотреть доклад Ольги Знаменской на GrowthMED 2024 на YouTube, в новой вкладке">
+            <img src="media/caaae5b3c5a2984a.webp" width="250" height="144" alt="" loading="lazy">
+            <span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 7.5v9l7-4.5z" fill="currentColor" stroke="none"/></svg>Смотреть доклад</span>
+          </a>
+          <div class="rn-speaker">
+            <h4>О проекте на&nbsp;GrowthMED 2024</h4>
+            <p>Ольга Знаменская рассказала, сколько обращений приносят карточки врачей в&nbsp;Яндексе.</p>
+          </div>
+          <a class="rn-read" href="#rn-report" aria-haspopup="dialog" aria-controls="rn-report">
+            <svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7v14h17M6 3h16v14H6zM6 14l5-5 5 5 2-2 4 4"/><circle cx="17.5" cy="7" r="1"/></svg>
+            Материалы доклада
+          </a>
+        </div>
+        <dialog class="rn-gallery rn-report" id="rn-report" aria-labelledby="rn-report-title">
+          <div class="rn-bar">
+            <h3 id="rn-report-title">Поисковый маркетинг в&nbsp;медицинской тематике</h3>
+            <form method="dialog"><button aria-label="Закрыть материалы доклада" autofocus><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></button></form>
+          </div>
+          <div class="rn-reader">
+            <div class="rn-byline">
+              Ольга Знаменская, GrowthMED 2024
+              <a href="https://www.youtube.com/watch?v=hNfGjSwmHJI" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 7.5v9l7-4.5z" fill="currentColor" stroke="none"/></svg>Смотреть на YouTube</a>
+            </div>
+            <div class="rn-text">
+              <p>Поисковое продвижение медицинского проекта не сводится к позициям по нескольким запросам. Чтобы поисковый канал действительно приводил пациентов, одного SEO недостаточно. Должен быть полноценный комплекс работ вместе с контентом, UX, доработкой сайта, репутацией и аналитикой. Разбираем этот подход на материалах доклада Ольги Знаменской и кейсе РНЦХ им. акад. Б. В. Петровского.</p>
+              <aside>О материале. Статья подготовлена по докладу «Поисковый маркетинг в медицинской тематике» (GROWTH + MED, 2024). На момент выступления Ольга Знаменская — маркетолог с 20-летним опытом, последние семь лет работающая в медицинском маркетинге; с 2021 года — руководитель отдела маркетинга и продаж НКЦ № 2 РНЦХ им. акад. Б. В. Петровского и эксперт по медицинским проектам Relevant.</aside>
+              <button class="rn-zoom" type="button" aria-label="Увеличить слайд" aria-pressed="false"><img loading="lazy" src="media/197672a3ae4b0b3a.webp" width="1920" height="1080" alt="Ольга Знаменская и вводная часть доклада «Поисковый маркетинг в медицинской тематике»"></button>
+              <p>Ольга Знаменская и вводная часть доклада.</p>
+              <h4>Почему поисковый маркетинг — больше, чем SEO</h4>
+              <p>Поисковый маркетинг — это широкая стратегия использования возможностей поисковых систем для привлечения целевой аудитории. Высокие позиции остаются важной частью работы, но сами по себе не гарантируют клинике обращения. Пользователь может перейти на страницу и уйти из-за непонятной структуры, слабого контента, отсутствия информации о враче или неудобной формы записи. Поэтому SEO должно работать вместе с другими инструментами, которые влияют на доверие, поведение и конверсию.</p>
+              <p>В комплексную работу входят несколько взаимосвязанных направлений:</p>
+              <ul><li><strong>SEO</strong> — поисковая оптимизация страниц и сайта для роста органической видимости</li><li><strong>SERM</strong> — работа с репутацией клиники и врачей в поисковой среде</li><li><strong>исследования</strong> — анализ лучших практик, пользовательского поведения и конкурентной среды</li><li><strong>контент-маркетинг</strong> — системное создание коммерческого и информационного контента</li><li><strong>доработка сайта</strong> — технические и UX-изменения, которые улучшают путь пользователя и конверсию</li><li><strong>аналитика</strong> — оценка трафика, поведения, обращений и результатов отдельных направлений</li></ul>
+              <p>Эти элементы нельзя вести изолированно. SEO приводит пользователя на страницу, но дальнейший результат зависит от того, насколько быстро он найдёт нужную информацию и сможет перейти к следующему действию. Контент-маркетинг расширяет охват, но без медицинской экспертизы и связи с коммерческими страницами трафик может не дать бизнес-результата. SERM помогает удерживать доверие к клинике и врачам, а аналитика показывает, какие направления действительно приводят обращения.</p>
+              <button class="rn-zoom" type="button" aria-label="Увеличить слайд" aria-pressed="false"><img loading="lazy" src="media/2e65025c40b162f3.webp" width="1920" height="1080" alt="Основные составляющие поискового маркетинга (SEM)"></button>
+              <p>Основные составляющие поискового маркетинга (SEM).</p>
+              <aside><strong>Ключевая мысль. </strong>Цель поискового маркетинга — не максимизировать отдельный SEO-показатель, а построить систему, в которой поисковая видимость превращается в целевой трафик, а трафик — в обращения.</aside>
+              <h4>Кейс: что даёт поисковый канал при большом масштабе</h4>
+              <p>На крупном медицинском проекте поисковый канал можно оценивать не только по позициям, но и по фактическому объёму трафика и обращений. На сайте ckbran.ru рост поисковой видимости сопровождался устойчивым увеличением посещаемости. Статистика за август 2024 года показывает масштаб канала и позволяет увидеть, как большой органический трафик превращается в реальные лиды.</p>
+              <button class="rn-zoom" type="button" aria-label="Увеличить слайд" aria-pressed="false"><img loading="lazy" src="media/f5e04888255ab62e.webp" width="1920" height="1080" alt="Статистика медицинского сайта за август 2024 года"></button>
+              <p>Статистика медицинского сайта за август 2024 года.</p>
+              <p>При этом миллион визитов не означает миллион потенциальных пациентов. Медицинский трафик неоднороден: часть пользователей приходит с информационными вопросами, другая уже ищет конкретную услугу или врача. В расчётной модели 80% посещений относились к информационному трафику с конверсией 0,25%, а 20% — к коммерческому с конверсией 6%. При общем объёме около миллиона визитов такая структура способна давать порядка 14 тысяч лидов в месяц.</p>
+              <p>Поэтому общую посещаемость нельзя рассматривать как главный показатель эффективности. Для клиники важнее понимать, какой трафик приходит на сайт, какие пользовательские намерения стоят за переходами, как конвертируются разные группы и сколько обращений получает каждое направление.</p>
+              <button class="rn-zoom" type="button" aria-label="Увеличить слайд" aria-pressed="false"><img loading="lazy" src="media/b3d2eef0394f0c87.webp" width="1920" height="1080" alt="Расчёт количества лидов с учётом доли информационного и коммерческого трафика"></button>
+              <p>Расчёт количества лидов с учётом доли информационного и коммерческого трафика.</p>
+              <h4>SEO: поисковой системе и пациенту нужна полезная страница</h4>
+              <p>Современное SEO — часть общей стратегии органического продвижения. Поисковой системе важно понять, соответствует ли страница запросу, полезна ли она пользователю и можно ли доверять самому ресурсу. Поэтому механическое размещение ключевых слов перестаёт быть самостоятельной стратегией: страница должна реально помогать человеку решить задачу.</p>
+              <p>Для качественного медицинского ресурса особенно важны несколько признаков:</p>
+              <ul><li>сайту можно доверять</li><li>информация на странице полезна и отвечает запросу</li><li>ресурс регулярно развивается и обновляется</li></ul>
+              <p>В медицинской тематике эти требования усиливаются. Пользователь принимает решение, связанное со здоровьем, поэтому ожидает не только совпадения страницы с запросом, но и понятного описания услуги, информации о специалистах, условиях приёма и дальнейших действиях. Чем меньше неопределённости остаётся после просмотра страницы, тем выше вероятность, что поисковый переход завершится обращением.</p>
+              <h4>Показатели взаимодействия и поведение пользователя</h4>
+              <p>Поведение посетителя помогает оценить, насколько хорошо страница решила его задачу. Если человек быстро возвращается в поиск с тем же запросом, значит, ответ оказался недостаточным или неудобным. Если он остаётся на сайте, изучает другие страницы, возвращается позже и переходит к записи, это уже другой сценарий взаимодействия.</p>
+              <p>При анализе страниц полезно смотреть не на один показатель, а на совокупность сигналов: отказы, время на сайте, глубину просмотра, возвраты к поиску, повторные визиты, внутренние переходы, CTR из выдачи и общую динамику посещаемости. Эти данные помогают понять, где именно пользователь теряется и какие изменения способны улучшить его путь.</p>
+              <button class="rn-zoom" type="button" aria-label="Увеличить слайд" aria-pressed="false"><img loading="lazy" src="media/aa73ee9f753bde73.webp" width="1920" height="1080" alt="Показатели взаимодействия, которые помогают оценивать поведение пользователей"></button>
+              <p>Показатели взаимодействия, которые помогают оценивать поведение пользователей.</p>
+              <aside><strong>Практический смысл. </strong>Удержание пользователя не должно быть самоцелью. Человек должен получить полезный ответ и естественно перейти к следующему шагу: другой материал, услуга, врач, звонок или запись.</aside>
+              <h4>Доработка сайта: что меняется после SEO-аудита</h4>
+              <p>SEO-аудит и аналитика часто показывают, что рост ограничивается не отсутствием текстов, а самим сайтом. Страница может хорошо ранжироваться, но быть неудобной, перегруженной или плохо вести к записи. Поэтому после анализа необходимо переходить к доработкам, которые одновременно улучшают пользовательский опыт и поддерживают развитие поискового ресурса.</p>
+              <p>В зависимости от задачи на странице могут появляться видео, слайдеры с фотографиями, интерактивные элементы, информационные блоки, визуальные подсказки и другие форматы. Их ценность не в декоративности. Каждый элемент должен помогать быстрее понять содержание, снять сомнение или перейти к следующему шагу.</p>
+              <p>Для медицинского сайта это может быть видео с врачом рядом с описанием сложной процедуры, отдельный блок с подготовкой к исследованию, наглядный список противопоказаний, навигация по длинной странице или связь статьи с конкретными специалистами и услугами.</p>
+              <h4>UX-исследования: превращаем наблюдения в конкретные улучшения</h4>
+              <p>UX-исследование позволяет перейти от субъективного «сделаем страницу красивее» к решениям, основанным на поведении пользователей. Специалист анализирует, как посетители взаимодействуют со страницами, где теряют внимание, какие элементы замечают и на каком этапе отказываются от дальнейшего действия. На основе этих данных формируются конкретные рекомендации по структуре, содержанию и интерфейсу.</p>
+              <p>Такая работа может дать сразу несколько эффектов:</p>
+              <ul><li>больше пользы для посетителя</li><li>рост внутренних переходов и более логичная перелинковка</li><li>увеличение времени взаимодействия с сайтом</li><li>рост конверсии</li></ul>
+              <p>UX поэтому нельзя считать отдельной дизайнерской задачей. На крупном медицинском сайте он напрямую связан и с SEO, и с коммерческим результатом: поисковая система приводит пользователя, а интерфейс и содержание должны помочь ему решить задачу, сохранить доверие и сделать следующий шаг.</p>
+              <button class="rn-zoom" type="button" aria-label="Увеличить слайд" aria-pressed="false"><img loading="lazy" src="media/fe6df37c1ee2cc99.webp" width="1920" height="1080" alt="Пример UX-исследования и блока, созданного по его результатам"></button>
+              <p>Пример UX-исследования и блока, созданного по его результатам.</p>
+              <h4>Контент-маркетинг — основа расширения поискового трафика</h4>
+              <p>Контент — основная точка взаимодействия пользователя с медицинским сайтом. Через него человек изучает услугу, читает статью, знакомится с врачом, уточняет показания, противопоказания, подготовку и возможные следующие шаги. Поэтому рост поискового трафика напрямую связан с тем, насколько системно клиника развивает коммерческий и информационный контент.</p>
+              <p>Но регулярная публикация текстов сама по себе не решает задачу. Материал должен соответствовать пользовательскому намерению. Коммерческий запрос требует полноценной страницы услуги, информационный — экспертной статьи, а разные интенты не всегда стоит объединять в один URL. Именно поэтому работа с контентом начинается не с написания текста, а с анализа спроса.</p>
+              <h5>Этап 1. Сбор запросов и определение интента</h5>
+              <p>Сначала собирается семантика по теме, затем определяется тип спроса. Один и тот же термин может использоваться в информационном и коммерческом контексте, поэтому важно посмотреть, какие документы поисковая система уже показывает по запросу: страницы услуг, статьи или смешанную выдачу.</p>
+              <p>Дополнительно полезно собирать URL страниц из топа и сравнивать их между собой. Это помогает решить, какие кластеры можно закрыть одной сильной страницей, а где нужны отдельные посадочные. Такой подход защищает от двух крайностей: одной общей страницы на десятки разных услуг и искусственного размножения почти одинаковых URL.</p>
+              <button class="rn-zoom" type="button" aria-label="Увеличить слайд" aria-pressed="false"><img loading="lazy" src="media/a91496e6cfea1366.webp" width="1920" height="1080" alt="Первый этап: сбор ключевых запросов и проверка их коммерциализации"></button>
+              <p>Первый этап: сбор ключевых запросов и проверка их коммерциализации.</p>
+              <h5>Этап 2. Анализ поисковой выдачи и лучших практик</h5>
+              <p>После сбора семантики мы анализируем сайты, которые уже занимают сильные позиции, и фиксируем решения, помогающие им отвечать на запрос пользователя. При этом полезно смотреть не только на прямых медицинских конкурентов, но и на лучшие практики из других высококонкурентных тематик, где давно развиваются сложные посадочные и конверсионные механики.</p>
+              <p>В анализ стоит включать не только тексты. Часто важнее увидеть, как устроены карточки врачей, калькуляторы, формы, таблицы, видео, блоки быстрых ответов, навигация по странице и другие нестандартные элементы. Эти наблюдения затем используются при проектировании собственной страницы, но не копируются механически.</p>
+              <button class="rn-zoom" type="button" aria-label="Увеличить слайд" aria-pressed="false"><img loading="lazy" src="media/3efcb305aa0a1c9c.webp" width="1920" height="1080" alt="Анализ топа поисковой выдачи и фиксация нестандартных решений"></button>
+              <p>Анализ топа поисковой выдачи и фиксация нестандартных решений.</p>
+              <h5>Этап 3. Подготовка технического задания</h5>
+              <p>Следующий шаг — превратить результаты исследования в техническое задание. На входе есть семантика, структура выдачи и набор пользовательских вопросов; на выходе должна появиться логичная архитектура будущего материала: заголовки, тематические блоки, ориентир по объёму и важные смысловые элементы.</p>
+              <p>Такое ТЗ не должно превращаться в перечень требований к плотности ключевых слов. Его задача — помочь автору раскрыть тему полно, сохранить естественный язык и одновременно учесть реальные формулировки спроса. По сути, хорошее техническое задание становится картой вопросов, на которые страница должна ответить.</p>
+              <button class="rn-zoom" type="button" aria-label="Увеличить слайд" aria-pressed="false"><img loading="lazy" src="media/f6804c5c69ab6446.webp" width="1920" height="1080" alt="Пример структуры и технического задания для медицинского текста"></button>
+              <p>Пример структуры и технического задания для медицинского текста.</p>
+              <h5>Этап 4. Создание текста и этап 5. Проверка</h5>
+              <p>В медицинской тематике автор должен одновременно разбираться в логике SEO-текста, уметь работать с медицинской информацией и писать понятно для пациента. Поэтому даже хороший черновик нельзя сразу публиковать. После написания материал проходит редактуру, проверку структуры, формулировок и соответствия поставленной задаче.</p>
+              <p>Редактура помогает убрать общие фразы, логические повторы и неточные формулировки, сделать текст удобнее для чтения и подготовить его к медицинской экспертизе. Только после этого материал можно рассматривать как полноценную часть страницы, а не как текстовый блок «для SEO».</p>
+              <h4>Экспертиза медицинского контента: почему врача нельзя исключать из процесса</h4>
+              <p>Для медицинских страниц достоверность важнее, чем для большинства коммерческих тематик. Качественный материал должен опираться на профессиональный медицинский взгляд, соответствовать актуальной практике и не содержать потенциально вредных рекомендаций. Никакая SEO-оптимизация не компенсирует ошибку в медицинской части.</p>
+              <p>Поэтому проверка врачом должна быть встроена в редакционный процесс, а не добавляться формально в конце. Особенно это важно для материалов о заболеваниях, лечении, диагностике и восстановлении, где даже небольшая неточность может повлиять на решение пациента.</p>
+              <button class="rn-zoom" type="button" aria-label="Увеличить слайд" aria-pressed="false"><img loading="lazy" src="media/2c362bd4b86f622a.webp" width="1920" height="1080" alt="Медицинская экспертиза — обязательный этап работы с экспертным контентом"></button>
+              <p>Медицинская экспертиза — обязательный этап работы с экспертным контентом.</p>
+              <p>Не менее важно показывать авторство. Пользователь должен понимать, кто отвечает за содержание материала: автор, медицинский редактор или врач, который проверил текст. Специальность, опыт и квалификация эксперта становятся частью доверия к странице и помогают отличить профессиональный материал от безличной SEO-заготовки.</p>
+              <button class="rn-zoom" type="button" aria-label="Увеличить слайд" aria-pressed="false"><img loading="lazy" src="media/6e62134dbb1b785b.webp" width="1920" height="1080" alt="Пример блока авторства и медицинской экспертизы на странице"></button>
+              <p>Пример блока авторства и медицинской экспертизы на странице.</p>
+              <h4>Создание страницы: поисковый трафик нужно сразу проектировать под конверсию</h4>
+              <p>Даже сильный текст может плохо работать, если страница неудобна. Для медицинской посадочной особенно важны три качества: информацию легко воспринимать, нужный ответ можно быстро найти, а следующий шаг понятен без лишних действий. Именно поэтому SEO-страница должна проектироваться одновременно как источник трафика и как инструмент конверсии.</p>
+              <p>В одном из медицинских проектов Relevant мы объединили лучшие практики SEO-страниц и лендингов в едином шаблоне услуги. Конверсия такого шаблона достигала 5%. Результат обеспечивала не одна кнопка, а совокупность решений: структура, визуальные акценты, понятная навигация, доверительные элементы и удобные сценарии записи.</p>
+              <h5>Конверсионные механики страницы услуги</h5>
+              <ul><li>блок содержания, который помогает быстро перейти к нужному разделу</li><li>понятный призыв к действию уже на первом экране</li><li>целевые баннеры, встроенные в основной текст</li><li>наглядные визуальные элементы вместо длинных описаний</li><li>связь контента с конкретным действием — записью, консультацией или выбором специалиста</li></ul>
+              <p>Пользователь медицинского сайта обычно приходит не ради самого чтения. Он хочет понять, проводится ли нужное исследование, подходит ли ему услуга, какой врач занимается проблемой, сколько это стоит и как записаться. Чем быстрее страница отвечает на эти вопросы, тем меньше вероятность, что человек вернётся в поиск и продолжит сравнивать конкурентов.</p>
+              <button class="rn-zoom" type="button" aria-label="Увеличить слайд" aria-pressed="false"><img loading="lazy" src="media/c1031f44f8dea361.webp" width="1920" height="1080" alt="Конверсионные механики шаблона страницы медицинской услуги"></button>
+              <p>Конверсионные механики шаблона страницы медицинской услуги.</p>
+              <h4>Почему шаблоны статей приходится менять</h4>
+              <p>Поведение аудитории меняется быстрее, чем многие шаблоны сайтов. Пользователи всё чаще просматривают длинные материалы по диагонали, ищут визуальные акценты и быстро переходят к нужному фрагменту. Эта привычка характерна не только для молодой аудитории, поэтому старые полотна текста постепенно теряют эффективность.</p>
+              <p>В Relevant мы переработали шаблон медицинских статей так, чтобы сохранить полноту экспертного материала, но сделать его легче для восприятия и связать с дальнейшими действиями пользователя.</p>
+              <p>В обновлённом шаблоне появились:</p>
+              <ul><li>регалии врача уже на первом экране как элемент доверия</li><li>блок «данной проблемой занимаются» со связанными специалистами</li><li>выделение ключевой информации рамками и графическими элементами</li><li>баннеры с акциями и лид-формы внутри материала</li><li>обновлённая форма записи с учётом адресов и филиалов</li></ul>
+              <p>В результате информационная статья перестаёт быть тупиковой точкой. Пользователь получает ответ на вопрос и одновременно видит, какие специалисты связаны с темой, какие услуги доступны и куда обратиться, если требуется очная медицинская помощь.</p>
+              <button class="rn-zoom" type="button" aria-label="Увеличить слайд" aria-pressed="false"><img loading="lazy" src="media/010d07309dc33c33.webp" width="1920" height="1080" alt="Доработанный шаблон медицинской статьи: блоки доверия, специалисты и конверсионные элементы"></button>
+              <p>Доработанный шаблон медицинской статьи: блоки доверия, специалисты и конверсионные элементы.</p>
+              <h4>SERM и отзывы: репутация становится частью поисковой стратегии</h4>
+              <p>SERM — управление репутацией в поисковых системах — не сводится к размещению заказных отзывов. Его задача — системно работать с тем, какую картину пользователь видит, когда ищет клинику, врача или отзывы о них. Для медицинской тематики это особенно важно: решение о записи часто принимается после дополнительной проверки репутации.</p>
+              <p>Даже высокая позиция сайта не гарантирует обращение, если рядом пользователь видит низкие рейтинги, большое количество негативных отзывов или заброшенные карточки. Поэтому репутационная работа должна идти параллельно с SEO, а не подключаться только после возникновения проблемы.</p>
+              <p>Контролировать нужно как бренд клиники, так и конкретных специалистов. Карточка врача в Яндексе может объединять отзывы с разных ресурсов — сайта клиники, медицинских агрегаторов, отзовиков и Яндекс Карт. В результате репутация специалиста становится частью его видимости ещё до перехода пользователя на сайт.</p>
+              <button class="rn-zoom" type="button" aria-label="Увеличить слайд" aria-pressed="false"><img loading="lazy" src="media/437db1e387876a78.webp" width="1920" height="1080" alt="Карточки врачей в Яндексе могут объединять отзывы из разных источников"></button>
+              <p>Карточки врачей в Яндексе могут объединять отзывы из разных источников.</p>
+              <h4>Дополнительные возможности выдачи: блок «Врачи» в Яндексе</h4>
+              <p>В медицинской тематике часть пользовательского пути проходит прямо в поисковой выдаче. Человек может увидеть врача, место приёма, стоимость и варианты записи ещё до посещения сайта. Поэтому работа с расширенными форматами поиска становится отдельным инструментом привлечения пациентов.</p>
+              <p>Если клиника не передаёт поисковой системе структурированную информацию о своих специалистах и услугах, это пространство занимают агрегаторы. Они получают видимость по брендовым и врачебным запросам, перехватывают переходы и становятся дополнительным посредником между пациентом и клиникой.</p>
+              <button class="rn-zoom" type="button" aria-label="Увеличить слайд" aria-pressed="false"><img loading="lazy" src="media/30c889ad9b26be1d.webp" width="1920" height="1080" alt="Пример блока «Врачи» в Яндексе"></button>
+              <p>Пример блока «Врачи» в Яндексе.</p>
+              <h4>Как фид врачей помогает получать заявки напрямую</h4>
+              <p>Один из способов уменьшить зависимость от агрегаторов — подготовить и загрузить специальный фид врачей. Он передаёт Яндексу структурированную информацию о специалистах и предложениях, чтобы запись из поискового блока могла вести непосредственно на сайт клиники.</p>
+              <p>Для пользователя сценарий остаётся привычным: он видит карточку врача в поиске и выбирает подходящий вариант. Для клиники меняется экономика канала — переход и дальнейшая запись происходят в собственной цифровой инфраструктуре, а не только через внешнюю площадку.</p>
+              <button class="rn-zoom" type="button" aria-label="Увеличить слайд" aria-pressed="false"><img loading="lazy" src="media/d13d924501000c96.webp" width="1920" height="1080" alt="Фид позволяет направлять запись из блока врачей на сайт клиники"></button>
+              <p>Фид позволяет направлять запись из блока врачей на сайт клиники.</p>
+              <h4>Результаты фида врачей: отдельный источник обращений</h4>
+              <p>Статистика за апрель–сентябрь 2024 года показывает, что фид врачей может быть самостоятельным источником обращений:</p>
+              <ul><li><strong>Посещения: </strong>26 235</li><li><strong>Все обращения: </strong>2 194</li><li><strong>Конверсия в обращения: </strong>8,36%</li><li><strong>Первичные обращения: </strong>1 479</li><li><strong>Конверсия в первичные обращения: </strong>5,73%</li></ul>
+              <p>Почти полторы тысячи первичных обращений за шесть месяцев хорошо показывают практический смысл такого инструмента. При большом количестве специалистов эффект масштабируется: каждая карточка врача становится дополнительной точкой входа, а клиника получает больше прямых контактов с пациентами.</p>
+              <button class="rn-zoom" type="button" aria-label="Увеличить слайд" aria-pressed="false"><img loading="lazy" src="media/c9e5ea13da3b70a0.webp" width="1920" height="1080" alt="Результаты трафика с фида Яндекса за апрель–сентябрь 2024 года"></button>
+              <p>Результаты трафика с фида Яндекса за апрель–сентябрь 2024 года.</p>
+              <h4>Почему такой проект нельзя вести силами одного SEO-специалиста</h4>
+              <p>Крупный медицинский проект требует разных компетенций. В работе Relevant были задействованы SEO-специалисты, линкбилдер, копирайтеры, редактор, frontend- и backend-разработчики, контент-маркетологи, бизнес-аналитик, менеджеры проекта, UX/UI-дизайнер, UX-исследователь и контент-менеджеры. Такой состав позволяет не только находить точки роста, но и быстро переводить их в реальные изменения сайта.</p>
+              <p>Это не означает, что каждой клинике нужна команда такого же размера. Смысл в другом: крупный результат складывается из нескольких специализаций. SEO определяет спрос и точки роста, редакция создаёт контент, врач обеспечивает экспертизу, разработчики внедряют технические решения, UX-команда улучшает пользовательский путь, а аналитика связывает изменения с обращениями и бизнес-показателями.</p>
+              <button class="rn-zoom" type="button" aria-label="Увеличить слайд" aria-pressed="false"><img loading="lazy" src="media/fd153516536d5f32.webp" width="1873" height="907" alt="Как организовать комплексную работу над медицинским сайтом"></button>
+              <p>Как организовать комплексную работу над медицинским сайтом.</p>
+              <p>Поисковый маркетинг не укладывается в одноразовую схему «собрали семантику — написали тексты — получили позиции». Работы идут параллельно, а решения регулярно пересматриваются по новым данным. Для крупной клиники последовательность может выглядеть так:</p>
+              <ol><li>Зафиксировать исходные бизнес-показатели: трафик, звонки, заявки, конверсию и долю разных типов поискового спроса</li><li>Проверить техническое состояние сайта и текущую поисковую видимость</li><li>Изучить спрос и топ выдачи, разделить коммерческие и информационные интенты, определить недостающие страницы</li><li>Сформировать ТЗ на контент и доработки страниц на основе данных выдачи и лучших практик</li><li>Создать и отредактировать материалы, подключив медицинскую экспертизу и понятное авторство</li><li>Доработать шаблоны страниц с учётом UX и конверсии: первый экран, навигацию, визуальные блоки, формы, связь с врачами и услугами</li><li>Системно работать с репутацией клиники и специалистов в поисковой среде</li><li>Использовать дополнительные форматы выдачи, включая карточки врачей и фиды</li><li>Измерять результат по обращениям и регулярно корректировать решения по данным</li></ol>
+              <p>На больших проектах процессы действительно идут одновременно. Пока разработчики исправляют технические ограничения, SEO-команда Relevant расширяет семантику и структуру, редакция готовит новые материалы, UX-специалисты исследуют поведение аудитории, а специалисты по репутации и поисковым сервисам развивают внешнее присутствие. Такая организация сокращает разрыв между аналитикой и внедрением.</p>
+              <h4>Главный вывод: поисковый маркетинг — это система, а не набор отдельных инструментов</h4>
+              <p>Масштабный результат в медицинской тематике невозможно объяснить одной «секретной» SEO-настройкой. Он складывается из сотен взаимосвязанных решений: технической оптимизации, структуры сайта, качественных коммерческих и информационных страниц, медицинской экспертизы, UX, репутации, работы с поисковыми форматами и постоянной аналитики.</p>
+              <p>Поэтому задача клиники должна звучать шире, чем «вывести сайт в ТОП». Гораздо важнее построить поисковое присутствие, которое стабильно приводит нужную аудиторию и превращает её в обращения. Позиции и трафик остаются важными промежуточными показателями, но бизнес-результат начинается там, где пользователь выбирает клинику и записывается на приём.</p>
+              <p>Практика Relevant показывает, что сильный результат появляется там, где команда агентства и специалисты клиники работают как единая система. Маркетологи и разработчики могут улучшить структуру, контент и интерфейс, но медицинская экспертиза и понимание реальных процессов внутри клиники остаются обязательной частью проекта.</p>
+              <button class="rn-zoom" type="button" aria-label="Увеличить слайд" aria-pressed="false"><img loading="lazy" src="media/95e9051a6cfdb9d1.webp" width="1920" height="1080" alt="Комплексный поисковый маркетинг строится на совместной работе Relevant и команды клиники"></button>
+              <p>Комплексный поисковый маркетинг строится на совместной работе Relevant и команды клиники.</p>
+            </div>
+          </div>
+        </dialog>
+        <dialog class="rn-gallery rn-review" id="rn-review" aria-label="Благодарственное письмо РНЦХ">
+          <form method="dialog"><button aria-label="Закрыть отзыв" autofocus><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></button></form>
+          <img id="rn-review-scan" src="media/48104efea07987d6.webp" width="1239" height="1754" loading="lazy" alt="Письмо РНЦХ с благодарностью за разработку и сопровождение официального сайта центра">
+        </dialog>
+        <dialog class="rn-gallery rn-campus-view" id="rn-campus-view" aria-label="Корпуса РНЦХ">
+          <form method="dialog"><button aria-label="Закрыть иллюстрацию" autofocus><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></button></form>
+          <button class="rn-zoom" type="button" aria-label="Увеличить иллюстрацию" aria-pressed="false"></button>
+        </dialog>
+      </article>
+      <article class="medical-case" id="labquest" aria-labelledby="labquest-name">
+        <div class="case-client">
+          <img src="media/cabc807bd61267d5.svg" width="146" height="140" alt="" loading="lazy">
+          <h3 id="labquest-name">Сеть лабораторий «ЛабКвест»</h3>
+          <span class="case-partnership">Январь 2023 — январь 2026</span>
+        </div>
+        <div class="case-main">
+          <div class="case-story">
+            <h4 class="case-total"><span class="case-result">120</span> <span>задач в&nbsp;месяц</span></h4>
+            <p>Начали с&nbsp;поддержки labquest.ru. Затем взяли в&nbsp;работу сайт Q-клиник. На&nbsp;обоих сайтах дорабатывали интерфейсы и&nbsp;административную панель 1С-Битрикс.</p>
+            <ul class="labquest-stats">
+              <li><strong>87%</strong> мелких задач закрывали в&nbsp;день обращения</li>
+              <li><strong>94%</strong> задач с&nbsp;дедлайном выполняли в&nbsp;срок</li>
+            </ul>
+            <h4>Интеграция с&nbsp;Mindbox</h4>
+            <p>Объединили данные с&nbsp;сайта, из&nbsp;приложения и&nbsp;отделений в&nbsp;едином профиле клиента. Настроили уведомления о&nbsp;готовности анализов по&nbsp;электронной почте, в&nbsp;СМС и&nbsp;через приложение.</p>
+            <a class="case-link" href="https://relevant.ru/cases/labquest/" target="_blank" rel="noopener" aria-label="Читать кейс «ЛабКвест» на relevant.ru в новой вкладке">
+              Читать кейс «ЛабКвест»
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5M14 3h7v7M21 3 10 14"/></svg>
+            </a>
+          </div>
+          <img class="labquest-cover" src="media/c29ca844ad9d700f.webp" width="1500" height="1296" loading="lazy" decoding="async" alt="Лабораторный штатив с пробирками «ЛабКвест»">
+        </div>
+        <figure class="case-review">
+          <img src="media/b9822fe5370e0430.webp" width="640" height="640" loading="lazy" alt="">
+          <blockquote>«Быстрые решения срочных задач даже в&nbsp;выходные дни и&nbsp;внимание к&nbsp;деталям помогли нам достичь поставленных целей и&nbsp;даже превзойти ожидания»</blockquote>
+          <button class="review-link" type="button" aria-haspopup="dialog" aria-controls="labquest-review">
+            <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+            Прочитать отзыв
+          </button>
+          <figcaption><strong>Анастасия Логова</strong>Директор по&nbsp;развитию брендов и&nbsp;маркетингу LabQuest и&nbsp;Q-клиник</figcaption>
+        </figure>
+        <dialog class="rn-gallery rn-review" id="labquest-review" aria-label="Благодарственное письмо «ЛабКвест»">
+          <form method="dialog"><button aria-label="Закрыть отзыв" autofocus><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></button></form>
+          <img src="media/44f3c607a9a4b086.webp" width="1040" height="1551" loading="lazy" alt="Благодарственное письмо АО «ЛабКвест» от 7 марта 2024 года за работу над Labquest.ru и Q-klinika.ru, в том числе за интеграцию с Mindbox.">
+        </dialog>
+      </article>
+      <section class="projects" id="projects" aria-labelledby="projects-title">
+        <h3 id="projects-title">Другие кейсы</h3>
+        <ul class="project-cards">
+          <li>
+            <a href="https://relevant.ru/cases/reaviz/" target="_blank" rel="noopener">
+              <img src="media/5daf865f735ace87.webp" width="960" height="552" loading="lazy" decoding="async" alt="">
+              <h4>Университет «Реавиз»
+                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5M14 3h7v7M21 3 10 14"/></svg>
+              </h4>
+              <p>Создали сайт, где абитуриенты выбирают программу и&nbsp;подают заявку на&nbsp;обучение.</p>
+              <span class="project-destination">Открыть кейс на relevant.ru в новой вкладке</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://relevant.ru/cases/gkb-veresaeva/" target="_blank" rel="noopener">
+              <img src="media/931431a2fb8efc49.webp" width="960" height="552" loading="lazy" decoding="async" alt="">
+              <h4>ГКБ им.&nbsp;В.&nbsp;В.&nbsp;Вересаева
+                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5M14 3h7v7M21 3 10 14"/></svg>
+              </h4>
+              <p>Добавили услуги и&nbsp;цены в&nbsp;карточку больницы на&nbsp;Яндекс Картах.</p>
+              <span class="project-destination">Открыть кейс на relevant.ru в новой вкладке</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://relevant.ru/cases/edental/" target="_blank" rel="noopener">
+              <img src="media/b4cd159c270bb639.webp" width="960" height="552" loading="lazy" decoding="async" alt="">
+              <h4>Стоматология «Эденталь»
+                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5M14 3h7v7M21 3 10 14"/></svg>
+              </h4>
+              <p>Настроили рекламу в&nbsp;VK и&nbsp;Яндекс Директе для&nbsp;записи на&nbsp;лечение.</p>
+              <span class="project-destination">Открыть кейс на relevant.ru в новой вкладке</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://relevant.ru/cases/branchevskogo-seo/" target="_blank" rel="noopener">
+              <img src="media/ab79896c8c5a8da7.webp" width="960" height="552" loading="lazy" decoding="async" alt="">
+              <h4>Клиника Бранчевского
+                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5M14 3h7v7M21 3 10 14"/></svg>
+              </h4>
+              <p>Обновили меню сайта глазной клиники и&nbsp;подготовили статьи о&nbsp;зрении.</p>
+              <span class="project-destination">Открыть кейс на relevant.ru в новой вкладке</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://relevant.ru/cases/zabota-o-blizkih/" target="_blank" rel="noopener">
+              <img src="media/fe3f660b43cc9fa4.webp" width="960" height="552" loading="lazy" decoding="async" alt="">
+              <h4>«Забота о&nbsp;близких»
+                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5M14 3h7v7M21 3 10 14"/></svg>
+              </h4>
+              <p>Настроили рекламу сети пансионатов для&nbsp;трёх районов Подмосковья.</p>
+              <span class="project-destination">Открыть кейс на relevant.ru в новой вкладке</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://relevant.ru/cases/icystit/" target="_blank" rel="noopener">
+              <img src="media/fbe586b7e3863947.webp" width="960" height="552" loading="lazy" decoding="async" alt="">
+              <h4>Портал iCystit
+                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5M14 3h7v7M21 3 10 14"/></svg>
+              </h4>
+              <p>Создали портал для&nbsp;врачей и&nbsp;пациентов. Перед&nbsp;приёмом можно заполнить анкету в&nbsp;Telegram.</p>
+              <span class="project-destination">Открыть кейс на relevant.ru в новой вкладке</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="project-clients" id="clients" aria-labelledby="clients-title">
+        <div class="clients-heading">
+          <h3 id="clients-title">Наши клиенты</h3>
+          <button type="button" aria-controls="client-logos" aria-expanded="false" hidden>
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M2 2h6v6H2zM12 2h6v6h-6zM2 12h6v6H2zM12 12h6v6h-6z"/>
+              <path d="M2 6h16m-4-4 4 4-4 4M18 14H2m4 4-4-4 4-4"/>
+            </svg>
+            <span>Показать все</span>
+          </button>
+        </div>
+        <div id="client-logos">
+          <ul class="clients">
+            <li><img class="logo-rnch" src="media/6c055ec3efed291b.svg" alt="РНЦХ им. академика Б. В. Петровского" loading="lazy"><span aria-hidden="true">РНЦХ им.&nbsp;акад.<br>Б.&nbsp;В.&nbsp;Петровского</span></li>
+            <li><img class="logo-labquest" src="media/70c1ae47550ec802.svg" alt="ЛабКвест" loading="lazy"></li>
+            <li><img class="logo-citilab" src="media/f6085b893dfbe7f9.webp" alt="Ситилаб" loading="lazy"></li>
+            <li><img class="logo-reaviz" src="media/b7b82850c8e9f905.svg" alt="Медицинский университет «Реавиз»" loading="lazy"></li>
+            <li><img class="logo-branchevsky" src="media/1e317e987ba7745d.webp" alt="Глазная клиника Бранчевского" loading="lazy"></li>
+            <li><img class="logo-gkb" src="media/2d8d788b53f0ff45.webp" alt="ГКБ им. В. В. Вересаева" loading="lazy"><span aria-hidden="true">ГКБ им.&nbsp;В.&nbsp;В.<br>Вересаева</span></li>
+            <li><img class="logo-edental" src="media/6b2e2d7e3fc1c47a.webp" alt="Эденталь" loading="lazy"></li>
+            <li><img class="logo-zub" src="media/10dec0be8ca734c8.webp" alt="Зуб.ру" loading="lazy"></li>
+          </ul>
+          <ul class="clients">
+            <li><img class="logo-polis" src="media/f8c3996d6029717a.webp" alt="Сеть медицинских центров «Полис»" loading="lazy"></li>
+            <li><img class="logo-eml" src="media/b5998660c2d4c1be.webp" alt="Express Medical Laboratory" loading="lazy"></li>
+            <li><img class="logo-lor" src="media/232e002c50f34218.webp" alt="Центр ЛОР помощи и слухопротезирования" loading="lazy"><span aria-hidden="true">Центр ЛОР<br>помощи</span></li>
+            <li><img class="logo-q-klinika" src="media/91dd8950c1e4f659.webp" alt="Q-клиника" loading="lazy"><span aria-hidden="true">Q-клиника</span></li>
+            <li><img class="logo-zabota" src="media/db42f6d8bb893837.webp" alt="Забота о близких" loading="lazy"></li>
+            <li><img class="logo-vremya" src="media/179c39c519c256e4.webp" alt="Время жизни" loading="lazy"></li>
+            <li><img class="logo-teplye" src="media/26fcd2ddc7ce4ba9.webp" alt="Тёплые беседы" loading="lazy"></li>
+            <li><img class="logo-icystit" src="media/736dfc5dafa21434.webp" alt="iCystit" loading="lazy"></li>
+          </ul>
+        </div>
+      </section>
+    </section>
+
+    <section class="workflow section" id="workflow" aria-labelledby="workflow-title">
+      <h2 id="workflow-title">Как устроена работа с&nbsp;нами</h2>
+      <div class="workflow-menu" role="group" aria-label="Этапы работы" hidden>
+        <button type="button" aria-controls="workflow-analysis"><span>01</span>Анализ</button>
+        <button type="button" aria-controls="workflow-format"><span>02</span>Формат</button>
+        <button type="button" aria-controls="workflow-contract"><span>03</span>Договор</button>
+        <button type="button" aria-controls="workflow-work"><span>04</span>Работа</button>
+        <button type="button" aria-controls="workflow-report"><span>05</span>Отчёт</button>
+      </div>
+      <div class="workflow-deck">
+        <ol class="workflow-steps">
+          <li id="workflow-analysis">
+            <div class="workflow-copy">
+              <svg class="workflow-icon" viewBox="0 0 32 32" aria-hidden="true">
+                <circle cx="13.5" cy="13.5" r="10"/><path d="m21 21 7.5 7.5M9 14v2m4.5-6v6m4.5-4v4"/>
+              </svg>
+              <h3>Изучаем задачу</h3>
+              <p>Обсуждаем цели клиники, изучаем аналитику и&nbsp;выбираем показатели, по&nbsp;которым оценим результат.</p>
+            </div>
+            <figure class="workflow-example workflow-analysis">
+              <figcaption>Пример задачи</figcaption>
+              <p>Заявок стало больше, а&nbsp;приёмов столько&nbsp;же. Где клиника теряет пациентов?</p>
+              <div class="workflow-path">
+                <span>Заявка</span>
+                <svg viewBox="0 0 32 16" aria-hidden="true"><path d="M1 8h29m-6-6 6 6-6 6"/></svg>
+                <span>Запись</span>
+                <svg viewBox="0 0 32 16" aria-hidden="true"><path d="M1 8h29m-6-6 6 6-6 6"/></svg>
+                <span>Приём</span>
+              </div>
+            </figure>
+          </li>
+          <li id="workflow-format">
+            <div class="workflow-copy">
+              <svg class="workflow-icon" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M3 9h6m7 0h13M3 23h13m7 0h6"/><circle cx="12.5" cy="9" r="3.5"/><circle cx="19.5" cy="23" r="3.5"/>
+              </svg>
+              <h3>Выбираем формат работы</h3>
+              <p>Оцениваем объём работ и&nbsp;бюджет. Вместе выбираем, как оплачивать проект.</p>
+            </div>
+            <dl class="workflow-example workflow-pricing">
+              <div>
+                <dt lang="en"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></svg>Fixed Price</dt>
+                <dd>Заранее согласуем цену за&nbsp;весь проект, например за&nbsp;сайт по&nbsp;готовому ТЗ.</dd>
+              </div>
+              <div>
+                <dt lang="en"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></svg>Time &amp; Materials</dt>
+                <dd>Оплата по&nbsp;часам. Подходит для&nbsp;развития и&nbsp;продвижения сайта.</dd>
+              </div>
+            </dl>
+          </li>
+          <li id="workflow-contract">
+            <div class="workflow-copy">
+              <svg class="workflow-icon" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M25 13V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v22a2 2 0 0 0 2 2h7M10 10h10m-10 5h6m-6 5h3M17 29l1-5 9-9 4 4-9 9-5 1Zm8-12 4 4"/>
+              </svg>
+              <h3>Заключаем договор</h3>
+              <p>Согласуем объём работ, сроки, стоимость и&nbsp;порядок приёмки. Подписываем договор.</p>
+            </div>
+            <div class="workflow-example workflow-contract" aria-hidden="true">
+              <img src="media/96fa1ca8c6924dec.svg" width="480" height="192" loading="lazy" alt="">
+            </div>
+          </li>
+          <li id="workflow-work">
+            <div class="workflow-copy">
+              <svg class="workflow-icon" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M12 26H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h18a2 2 0 0 1 2 2v5M8 10l2 2 4-4m3 2h3M8 18l2 2 3-3"/><circle cx="22" cy="22" r="7.5"/><path d="M22 18v4l3 2"/>
+              </svg>
+              <h3>Выполняем задачи</h3>
+              <p>Задачи ведём в&nbsp;ПланФиксе. Время по&nbsp;каждой фиксируем во&nbsp;внутренней системе.</p>
+              <div class="workflow-ai">
+                <p>Нейросети готовят черновики текстов, редактор их проверяет.</p>
+                <ul aria-label="Примеры инструментов">
+                  <li><img src="media/ef5ccfd62c285f06.svg" width="32" height="32" loading="lazy" alt="">ChatGPT</li>
+                  <li><img src="media/58529beb8942a93c.svg" width="32" height="32" loading="lazy" alt="">Claude</li>
+                  <li><img src="media/cfa641a11b950ab3.svg" width="32" height="32" loading="lazy" alt="">Gemini</li>
+                </ul>
+              </div>
+            </div>
+            <figure class="workflow-example workflow-hours">
+              <figcaption>Учёт времени · условный пример</figcaption>
+              <dl>
+                <div><dt>Анализ обращений</dt><dd>3 ч</dd></div>
+                <div><dt>Доработка формы записи</dt><dd>5 ч</dd></div>
+                <div><dt>Всего</dt><dd>8 ч</dd></div>
+              </dl>
+            </figure>
+          </li>
+          <li id="workflow-report">
+            <div class="workflow-copy">
+              <svg class="workflow-icon" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M4 4v24h24M10 22v-5m7 5V12m7 10V9M9 10l7-6 4 2 6-4"/>
+              </svg>
+              <h3>Готовим отчёт</h3>
+              <p>Показываем выполненные задачи, затраченные часы и&nbsp;динамику показателей. Вместе планируем следующий этап.</p>
+            </div>
+            <figure class="workflow-example workflow-report">
+              <figcaption>Фрагмент отчёта · условные данные</figcaption>
+              <p>Доля заявок, которые привели к&nbsp;записи на&nbsp;приём</p>
+              <dl>
+                <div><dt>До изменений</dt><dd><span style="width: 40%"></span>40%</dd></div>
+                <div><dt>После</dt><dd><span style="width: 55%"></span>55%</dd></div>
+              </dl>
+            </figure>
+          </li>
+        </ol>
+        <div class="workflow-nav" hidden>
+          <button type="button" aria-label="Предыдущий этап">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg>
+          </button>
+          <button type="button">
+            <span>Далее</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path class="workflow-forward" d="M3 12h18m-7-7 7 7-7 7"/>
+              <path class="workflow-restart" d="M21 3v6h-6M21 9l-2.6-3.3A9 9 0 1 0 21 13"/>
+            </svg>
+          </button>
+          <span class="workflow-status" role="status"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section section--panel" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Обсудим вашу задачу?</h2>
+      <div class="contact-people">
+        <figure>
+          <div class="portrait" style="--zoom: 206%; --center: 52%; --eyes: 24.8%">
+            <img src="media/dec3af008b0230b9.webp" width="1230" height="1845" alt="" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            <span class="person-name">Ирина Цибер</span>
+            <span class="person-role">Руководитель медицинского направления</span>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="portrait" style="--zoom: 208%; --center: 47.5%; --eyes: 23.9%">
+            <img src="media/61a9214adf54b446.webp" width="1230" height="1845" alt="" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            <span class="person-name">Анна Самуткина</span>
+            <span class="person-role">Менеджер медицинских проектов</span>
+          </figcaption>
+        </figure>
+      </div>
+      
+      <figure class="contact-quote">
+        <blockquote aria-labelledby="contact-author">
+          <p>«На первой встрече мы с&nbsp;Анной вместе разбираем задачи вашей клиники. Я&nbsp;помогаю определить цели проекта и&nbsp;собираю для вас выделенную команду.</p>
+          <p>Анна ведёт проект с&nbsp;первого дня. Она согласует с&nbsp;вами приоритеты, координирует работу специалистов и&nbsp;следит за&nbsp;сроками».</p>
+        </blockquote>
+        <figcaption id="contact-author">Ирина Цибер</figcaption>
+      </figure>
+      <div class="contact-actions">
+        <a class="primary" href="https://relevant.ru/discuss/" target="_blank" rel="noopener noreferrer">Оставить заявку
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <address>
+          <a href="tel:+78003330421">8 800 333-04-21</a>
+          <a href="mailto:info@relevant.ru">info@relevant.ru</a>
+        </address>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-main">
+      <a class="brand" href="https://relevant.ru/" aria-label="Основной сайт Relevant">
+        <img src="media/25c64c7ce39d9730.svg" width="195" height="29" loading="lazy" alt="Relevant">
+      </a>
+      <nav aria-label="Разделы страницы">
+        <a href="#team">Команда</a>
+        <a href="#cases">Проекты</a>
+        <a href="#clients">Клиенты</a>
+        <a href="#workflow">Как работаем</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <a class="back-top" href="#top" aria-label="Наверх">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg>
+      </a>
+    </div>
+    <div class="footer-legal">
+      <span>© ООО «Релевант медиа» <span>ИНН 6316191338</span></span>
+      <a href="https://relevant.ru/privacy/" target="_blank" rel="noopener">Политика обработки персональных данных</a>
+      <a href="https://relevant.ru/consent/" target="_blank" rel="noopener">Согласие на обработку персональных данных</a>
+    </div>
+  </footer>
+<script>(()=>{const n=document.querySelector("#system"),t=n.querySelector(".stack"),o=[...n.querySelectorAll("details")],a=[...t.children];let c=o.findIndex(e=>e.open);function i(e){e!==c&&(c=e,t.removeAttribute("data-enter"),t.toggleAttribute("data-joined",e<0),e>=0&&t.style.setProperty("--selected",e),a.forEach((r,s)=>r.toggleAttribute("data-lit",s===e)))}if(o.forEach((e,r)=>{e.addEventListener("toggle",()=>{e.open?(o.forEach(s=>{e!==s&&(s.open=!1)}),i(r)):o.some(s=>s.open)||i(-1)})}),"IntersectionObserver"in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches){t.setAttribute("data-enter","");const e=new IntersectionObserver(([r])=>{!r.isIntersecting||r.intersectionRatio<.22||(t.removeAttribute("data-enter"),e.disconnect())},{threshold:.22});e.observe(t)}})();
+</script>
+<script>(()=>{const l=document.querySelector("#team"),n=l.querySelector(".team-stage"),o=n.querySelector("h2"),[a,g]=o.children,x=n.querySelector(".team-copy"),v=n.querySelector(".people"),q=[...v.querySelectorAll("figure")],S=v.querySelector(".team-count"),u=n.querySelector(".show-team"),b=document.querySelector("#system .stack"),W=matchMedia("(min-width: 991px) and (min-height: 600px) and (prefers-reduced-motion: no-preference)"),A=e=>Math.min(1,Math.max(0,e)),r=e=>{const t=A(e);return t*t*(3-2*t)};let w=0,s;function m(e,t,i){e.style.opacity=t,e.style.transform="translateY("+(1-t)*i+"px)"}function M(){if(w=0,!s)return;const{height:e,length:t,x:i,y:d,scale:p,indent:k}=s,h=l.getBoundingClientRect().top,c=A(-h/t),y=1-r((c-.07)/.64);b.toggleAttribute("data-exit",h<e*.78),o.style.transform="translate("+i*y+"px,"+d*y+"px) scale("+(1+(p-1)*y)+")";const L=r((.62-h/e)/.43);a.style.transform="translate("+k*y+"px,"+(1-L)*32+"px)",a.style.opacity=L,m(g,r((.53-h/e)/.43),36),a.style.setProperty("--unwritten",1-r((.36-h/e+c)/.36)),m(x,r((c-.59)/.28),28),q.forEach((H,P)=>m(H,r((c-.53-P*.042)/.28),52)),m(S,r((c-.72)/.28),52),u.hidden=c>=.4,u.style.opacity=1-r(c/.4)}function E(){!w&&s&&(w=requestAnimationFrame(M))}function f(){const e=W.matches&&o.offsetWidth>0;if(l.toggleAttribute("data-motion",e),!e){s=null,b.removeAttribute("data-exit"),u.hidden=!0,a.style.removeProperty("--unwritten");for(const p of[o,a,g,x,...q,S])p.style.removeProperty("opacity"),p.style.removeProperty("transform");return}const t=Math.max(1,l.offsetHeight-n.offsetHeight),i=t/.85,d=Math.min(n.clientWidth*.95/o.offsetWidth,i*.5/o.offsetHeight);s={length:t,height:i,scale:d,x:(n.clientWidth-o.offsetWidth*d)/2-o.offsetLeft,y:(i-o.offsetHeight*d)/2-o.offsetTop,indent:(g.offsetWidth-a.offsetWidth)/2},E()}u.addEventListener("click",()=>{if(!s)return;const e=scrollY+l.getBoundingClientRect().top+s.length;v.focus({preventScroll:!0}),window.scrollTo({top:e,behavior:"smooth"})}),W.addEventListener("change",f),window.addEventListener("scroll",E,{passive:!0}),window.addEventListener("resize",f),"ResizeObserver"in window&&new ResizeObserver(f).observe(n),document.fonts.ready.then(f),f()})();
+</script>
+<script>(()=>{const o=document.getElementById("inquiry"),c=[...o.querySelectorAll(".inquiry-menu button")],n=c.map(e=>document.getElementById(e.getAttribute("aria-controls"))),[a,u]=o.querySelectorAll(".inquiry-nav button"),d=o.querySelector(".inquiry-nav span");let t=0;function l(e,i=!1){if(e<0||e>=n.length)return;t=e,n.forEach((g,s)=>{g.hidden=s!==t,c[s].setAttribute("aria-pressed",String(s===t))}),d.textContent=t+1+" из "+n.length,a.disabled=t===0,u.disabled=t===n.length-1;const r=n[t].querySelector("h3");i&&(r.tabIndex=-1,r.focus({preventScroll:!0})),r.getBoundingClientRect().top<0&&r.scrollIntoView({block:"start"})}c.forEach((e,i)=>e.addEventListener("click",()=>l(i))),a.addEventListener("click",()=>l(t-1,t===1)),u.addEventListener("click",()=>l(t+1,t===n.length-2))})();
+</script>
+<script>(()=>{const a=document.getElementById("rnch"),u=a.querySelector(".rn-campus"),s=a.querySelector("#rn-campus-view"),l=s.querySelector(".rn-zoom"),o=a.querySelector("#rn-report");function d(t,r){t.toggleAttribute("data-zoom",r),t.setAttribute("aria-pressed",String(r));const n=t===l?"иллюстрацию":"слайд";t.setAttribute("aria-label",(r?"Уменьшить ":"Увеличить ")+n);const e=t===l&&r;t.scrollLeft=e?(t.scrollWidth-t.clientWidth)/2:0,t.scrollTop=e?(t.scrollHeight-t.clientHeight)/2:0}if([l,...o.querySelectorAll(".rn-zoom")].forEach(t=>{t.addEventListener("click",r=>{r.preventDefault(),d(t,!t.hasAttribute("data-zoom"))})}),typeof o.showModal=="function"){let t=function(){o.open||(o.showModal(),o.scrollTop=0)},r=function(){location.hash==="#rn-report"&&(a.querySelector("#rn-talk").scrollIntoView({block:"center"}),t())},n=function(e){const c=e.currentTarget;if(e.target!==c)return;const i=c.getBoundingClientRect();(e.clientX<i.left||e.clientX>i.right||e.clientY<i.top||e.clientY>i.bottom)&&c.close()};var f=t,h=r,p=n;u.addEventListener("click",()=>{if(!l.firstChild){const e=u.querySelector("img").cloneNode();e.loading="eager",l.append(e)}d(l,!1),s.showModal()}),s.addEventListener("click",n),document.querySelectorAll(".medical-case .review-link").forEach(e=>{const c=document.getElementById(e.getAttribute("aria-controls"));e.addEventListener("click",()=>{c.showModal(),c.scrollTop=0}),c.addEventListener("click",n)}),a.querySelector(".rn-read").addEventListener("click",e=>{e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||(e.preventDefault(),t())}),o.addEventListener("close",()=>{o.querySelectorAll("[data-zoom]").forEach(e=>d(e,!1)),location.hash==="#rn-report"&&history.replaceState(null,"","#rn-talk")}),window.addEventListener("hashchange",r),r(),o.addEventListener("click",n)}})();
+</script>
+<script>(()=>{const l=document.getElementById("workflow"),a=l.querySelector(".workflow-menu"),e=[...a.querySelectorAll("button")],n=e.map(t=>document.getElementById(t.getAttribute("aria-controls"))),i=l.querySelector(".workflow-nav"),[h,u]=i.querySelectorAll("button"),g=i.querySelector('[role="status"]');let s=0;function o(t){if(t<0||t>=n.length)return;s=t,n.forEach((c,d)=>{c.hidden=d!==t,e[d].setAttribute("aria-pressed",String(d===t))}),h.setAttribute("aria-disabled",String(t===0));const r=t===n.length-1;u.querySelector("span").textContent=r?"К началу":"Далее",u.classList.toggle("restart",r),g.textContent="Этап "+(t+1)+" из "+n.length+". "+n[t].querySelector("h3").textContent}e.forEach((t,r)=>t.addEventListener("click",()=>o(r))),a.addEventListener("keydown",t=>{const r=e.indexOf(t.target),c={ArrowLeft:Math.max(r-1,0),ArrowRight:Math.min(r+1,e.length-1),Home:0,End:e.length-1};t.altKey||t.metaKey||t.ctrlKey||!(t.key in c)||(t.preventDefault(),o(c[t.key]),e[s].focus())}),h.addEventListener("click",()=>o(s-1)),u.addEventListener("click",()=>o((s+1)%n.length)),l.classList.add("is-interactive"),o(0),a.hidden=i.hidden=!1})();
+</script>
+<script>(()=>{if(!("IntersectionObserver"in window))return;const o=matchMedia("(prefers-reduced-motion: no-preference)");if(o.matches&&Element.prototype.animate){const e=new IntersectionObserver(n=>{for(const{target:t,isIntersecting:l}of n){if(!l||(e.unobserve(t),!o.matches||t.matches(":focus-within"))||t.closest(".team[data-motion]"))continue;const r=t.parentElement,v=r.matches(".expertise, .people, .project-cards, .contact-people")?Array.from(r.children).indexOf(t)%3:0,c=t.matches(".layers, .rn-campus, .labquest-cover, .inquiry-book");t.animate([{opacity:.08,transform:c?"translateY(18px) scale(.97)":"translateY(14px)"},{opacity:1,transform:"none"}],{duration:c?680:480,delay:c?70:v*65,easing:"cubic-bezier(.2,.7,.2,1)",fill:"backwards"})}},{rootMargin:"0px 0px 20px"});document.querySelectorAll([".intro > div",".layers",".expertise article",".system-intro",".situations",".team h2",".team-copy",".people > *",".inquiry-brief",".inquiry-book",".inquiry-care",".cases-intro",".case-client",".case-story",".rn-campus",".labquest-cover",".case-review",".rn-talk","#projects-title",".project-cards li",".clients-heading","#client-logos","#workflow-title",".workflow-menu",".workflow-deck","#contact-title",".contact-people figure",".contact-quote",".contact-actions",".site-footer"].join(",")).forEach(n=>e.observe(n))}const i=document.getElementById("client-logos"),a=document.querySelector(".clients-heading button"),m=[...i.children].map(e=>({list:e,items:[...e.children],first:-1}));let b=!1,s=!1,d=!1,f=0,u=0,p=0,h=0;function w(e,n){const t=e.items.length,l=(n%t+t)%t,r=Math.floor(l);r!==e.first&&(e.items.forEach((v,c)=>{v.style.order=c<r?"1":""}),e.first=r),e.list.style.transform="translate3d(calc(var(--cell) * "+(r-l)+"),0,0)"}function q(e){const n=Math.min(64,e-p);p=e;const t=(window.scrollY-h)*(1-Math.exp(-n/105));h+=t,u+=t/310+(d?0:n/9e3),w(m[0],u),w(m[1],.45-u),f=requestAnimationFrame(q)}function y(){cancelAnimationFrame(f),!(!b||!o.matches||s||document.hidden)&&(h=window.scrollY,p=performance.now(),f=requestAnimationFrame(q))}function g(){a.hidden=!o.matches,a.setAttribute("aria-expanded",String(s)),a.querySelector("span").textContent=s?"Свернуть":"Показать все",i.classList.toggle("is-moving",o.matches&&!s);for(const e of m)e.first=-1,e.list.style.transform="",e.items.forEach(n=>{n.style.order=""});y()}a.addEventListener("click",()=>{s=!s,g()}),i.addEventListener("mouseenter",()=>{d=!0}),i.addEventListener("mouseleave",()=>{d=!1}),document.addEventListener("visibilitychange",y),o.addEventListener("change",g),new IntersectionObserver(([e])=>{b=e.isIntersecting,y()}).observe(i),g()})();
+</script>
+</body>
+</html>

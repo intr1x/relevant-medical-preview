@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="column">
+      <stop stop-color="#a8c5ff"/><stop offset=".49" stop-color="#779ce1"/><stop offset=".5" stop-color="#2a477e"/><stop offset="1" stop-color="#4069b0"/>
+    </linearGradient>
+    <linearGradient id="rose">
+      <stop stop-color="#ffbdb5"/><stop offset=".49" stop-color="#ef9992"/><stop offset=".5" stop-color="#ae5359"/><stop offset="1" stop-color="#df8584"/>
+    </linearGradient>
+    <path id="top" d="M0 4L8 0L16 4L8 8Z" fill="#c7d9ff"/>
+    <path id="lines" d="M0 4L8 8L16 4" fill="none" stroke="#eef5ff" stroke-width=".85"/>
+    <g id="band"><use href="#lines"/><use href="#lines" y="3"/><use href="#lines" y="6"/></g>
+  </defs>
+  <g fill="url(#column)">
+    <path d="M4 41L12 37L20 41V57L12 61L4 57Z"/>
+    <path d="M24 24L32 20L40 24V57L32 61L24 57Z"/>
+    <path fill="url(#rose)" d="M44 7L52 3L60 7V57L52 61L44 57Z"/>
+  </g>
+  <use href="#top" x="4" y="37"/><use href="#top" x="24" y="20"/><path d="M44 7L52 3L60 7L52 11Z" fill="#ffddd6"/>
+  <use href="#band" x="4" y="40"/><use href="#band" x="24" y="23"/><use href="#band" x="44" y="6"/>
+</svg>

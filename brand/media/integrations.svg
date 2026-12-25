@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ring" x2=".85" y2="1">
+      <stop stop-color="#bcd4ff"/><stop offset=".54" stop-color="#6087cf"/><stop offset="1" stop-color="#223f72"/>
+    </linearGradient>
+    <linearGradient id="rose" x2=".85" y2="1">
+      <stop stop-color="#ffddd6"/><stop offset=".54" stop-color="#f9a9a0"/><stop offset="1" stop-color="#bc6067"/>
+    </linearGradient>
+    <rect id="link" x="0" y="19" width="38" height="25" rx="12.5"/>
+    <g id="chain">
+      <use href="#link" stroke="#30538e" stroke-width="9" y="3"/>
+      <use href="#link" stroke="#d4e1fa" stroke-width="8" y="2"/>
+      <use href="#link" stroke="url(#ring)" stroke-width="8"/>
+    </g>
+    <clipPath id="over"><path d="M28 17H47V32H28Z"/></clipPath>
+  </defs>
+  <g transform="translate(2) rotate(-43 30 32)">
+    <use href="#chain"/><use href="#chain" x="22"/><use href="#link" x="22" stroke="url(#rose)" stroke-width="8"/>
+    <use href="#chain" clip-path="url(#over)"/>
+  </g>
+</svg>
